@@ -9,6 +9,7 @@ FONTES = [
  ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/ADMINISTRACAO-PUBLICA", ("www.camara.leg.br","www2.camara.leg.br")),
  ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/TRABALHO-E-PREVIDENCIA", ("www.camara.leg.br","www2.camara.leg.br")),
  ("Câmara Municipal de Porto Feliz", "https://www.portofeliz.sp.leg.br/institucional/noticias/RSS", ("www.portofeliz.sp.leg.br","portofeliz.sp.leg.br")),
+ ("Prefeitura de Porto Feliz", "https://ecrie20.com.br/portofeliz.sp.gov.br/feed.xml", ("portofeliz.sp.gov.br","www.portofeliz.sp.gov.br")),
 ]
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
