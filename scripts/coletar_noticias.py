@@ -1,3 +1,4 @@
+import feedparser
 import html, json, re, unicodedata, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -19,12 +20,11 @@ def main():
             req=urllib.request.Request(url,headers={"User-Agent":"SindServ-Porto-Feliz/1.0"})
             with urllib.request.urlopen(req,timeout=30) as resp:
                 raw=resp.read(4000000)
-            import feedparser
             feed=feedparser.parse(raw)
-            if not feed.entries or not feed.version:
+            if not feed.version or not feed.entries:
                 raise ValueError("Resposta sem feed reconhecido: "+str(feed.get("bozo_exception","")))
             entradas=feed.entries
-            print(f"{fonte}: {len(entradas)} entradas; formato {feed.version}")
+            print(f"{fonte}: {len(entradas)} entradas recebidas")
             sucesso+=1
             for item in entradas:
                 titulo=(item.get("title") or "").strip()
