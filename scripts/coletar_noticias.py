@@ -19,23 +19,19 @@ def main():
             req=urllib.request.Request(url,headers={"User-Agent":"SindServ-Porto-Feliz/1.0"})
             with urllib.request.urlopen(req,timeout=30) as resp:
                 raw=resp.read(4000000)
-                def corrigir_entidade(m):
-                    nome=m.group(1).decode("ascii")
-                    if nome in ("amp","lt","gt","quot","apos"): return m.group(0)
-                    valor=html.unescape("&"+nome+";")
-                    if valor=="&"+nome+";": return b"&amp;"+m.group(1)+b";"
-                    return "".join("&#%d;" % ord(c) for c in valor).encode("ascii")
-                raw=re.sub(rb"&([A-Za-z][A-Za-z0-9]+);", corrigir_entidade, raw)
-                raiz=ET.fromstring(raw)
-            entradas=raiz.findall(".//item")
-            if not entradas: raise ValueError("Feed sem itens RSS")
+            import feedparser
+            feed=feedparser.parse(raw)
+            if not feed.entries or not feed.version:
+                raise ValueError("Resposta sem feed reconhecido: "+str(feed.get("bozo_exception","")))
+            entradas=feed.entries
+            print(f"{fonte}: {len(entradas)} entradas; formato {feed.version}")
             sucesso+=1
             for item in entradas:
-                titulo=(item.findtext("title") or "").strip()
-                link=(item.findtext("link") or "").strip()
+                titulo=(item.get("title") or "").strip()
+                link=(item.get("link") or "").strip()
                 if not titulo or not relevante(titulo) or urlsplit(link).hostname not in ("www12.senado.leg.br","www.senado.leg.br"): continue
                 if not link.startswith("https://"): continue
-                try: data=parsedate_to_datetime(item.findtext("pubDate")).astimezone(timezone.utc).isoformat()
+                try: data=parsedate_to_datetime(item.get("published") or item.get("updated")).astimezone(timezone.utc).isoformat()
                 except (ValueError,TypeError): continue
                 itens[link]={"titulo":titulo,"url":link,"fonte":fonte,"data":data}
         except Exception as erro: print(f"{fonte}: {erro}")
