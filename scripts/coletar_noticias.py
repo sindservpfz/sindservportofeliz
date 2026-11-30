@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
-FONTES = {"Senado Federal": "https://www12.senado.leg.br/noticias/feed/todasnoticias"}
+FONTES = {"Senado Federal": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS"}
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
