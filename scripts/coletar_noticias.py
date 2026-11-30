@@ -1,4 +1,4 @@
-import json, re, unicodedata, urllib.request, xml.etree.ElementTree as ET
+import html, json, re, unicodedata, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
 from email.utils import parsedate_to_datetime
@@ -18,7 +18,15 @@ def main():
         try:
             req=urllib.request.Request(url,headers={"User-Agent":"SindServ-Porto-Feliz/1.0"})
             with urllib.request.urlopen(req,timeout=30) as resp:
-                raiz=ET.fromstring(resp.read(4000000))
+                raw=resp.read(4000000)
+                def corrigir_entidade(m):
+                    nome=m.group(1).decode("ascii")
+                    if nome in ("amp","lt","gt","quot","apos"): return m.group(0)
+                    valor=html.unescape("&"+nome+";")
+                    if valor=="&"+nome+";": return b"&amp;"+m.group(1)+b";"
+                    return "".join("&#%d;" % ord(c) for c in valor).encode("ascii")
+                raw=re.sub(rb"&([A-Za-z][A-Za-z0-9]+);", corrigir_entidade, raw)
+                raiz=ET.fromstring(raw)
             entradas=raiz.findall(".//item")
             if not entradas: raise ValueError("Feed sem itens RSS")
             sucesso+=1
