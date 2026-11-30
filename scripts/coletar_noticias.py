@@ -1,21 +1,25 @@
 import feedparser
-import html, json, re, unicodedata, urllib.request, xml.etree.ElementTree as ET
+import calendar, json, re, unicodedata, urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
-from email.utils import parsedate_to_datetime
-from datetime import datetime, timezone
+from urllib.parse import urlsplit, urlunsplit
+from datetime import datetime, timezone, timedelta
 
-FONTES = {"Senado Federal": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS"}
+FONTES = [
+ ("Senado Federal", "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS", ("www12.senado.leg.br","www.senado.leg.br")),
+ ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/ADMINISTRACAO-PUBLICA", ("www.camara.leg.br","www2.camara.leg.br")),
+ ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/TRABALHO-E-PREVIDENCIA", ("www.camara.leg.br","www2.camara.leg.br")),
+]
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
 def relevante(s):
-    return bool(re.search(r"servidor(?:es)? public|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev", normal(s)))
+    return bool(re.search(r"servidor(?:es)? (?:public|municip|estadu|federa)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|magisterio|guarda(?:s)? municip|reajuste salarial|plano de carreira|concurso publico", normal(s)))
 def main():
-    dados=json.loads(ARQUIVO.read_text()) if ARQUIVO.exists() else {"noticias":[]}
+    dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
     sucesso=0
-    for fonte,url in FONTES.items():
+    limite=datetime.now(timezone.utc)-timedelta(days=60)
+    for fonte,url,hosts in FONTES:
         try:
             req=urllib.request.Request(url,headers={"User-Agent":"SindServ-Porto-Feliz/1.0"})
             with urllib.request.urlopen(req,timeout=30) as resp:
@@ -23,19 +27,25 @@ def main():
             feed=feedparser.parse(raw)
             if not feed.version or not feed.entries:
                 raise ValueError("Resposta sem feed reconhecido: "+str(feed.get("bozo_exception","")))
-            entradas=feed.entries
-            print(f"{fonte}: {len(entradas)} entradas recebidas")
             sucesso+=1
-            for item in entradas:
+            aceitas=0
+            for item in feed.entries:
                 titulo=(item.get("title") or "").strip()
+                resumo=re.sub(r"<[^>]*>"," ",item.get("summary") or "")
                 link=(item.get("link") or "").strip()
-                if not titulo or not relevante(titulo) or urlsplit(link).hostname not in ("www12.senado.leg.br","www.senado.leg.br"): continue
-                if not link.startswith("https://"): continue
-                try: data=parsedate_to_datetime(item.get("published") or item.get("updated")).astimezone(timezone.utc).isoformat()
-                except (ValueError,TypeError): continue
-                itens[link]={"titulo":titulo,"url":link,"fonte":fonte,"data":data}
+                u=urlsplit(link)
+                if not titulo or u.hostname not in hosts or u.scheme not in ("http","https"): continue
+                if not relevante(titulo+" "+resumo): continue
+                dt=item.get("published_parsed") or item.get("updated_parsed")
+                if not dt: continue
+                data=datetime.fromtimestamp(calendar.timegm(dt),timezone.utc)
+                if data<limite: continue
+                link=urlunsplit(("https",u.hostname,u.path,u.query,""))
+                itens[link]={"titulo":titulo,"url":link,"fonte":fonte,"data":data.isoformat()}
+                aceitas+=1
+            print(f"{fonte}: {len(feed.entries)} entradas recebidas, {aceitas} relevantes")
         except Exception as erro: print(f"{fonte}: {erro}")
     if not sucesso: raise SystemExit("Nenhuma fonte respondeu com RSS válido; arquivo preservado.")
-    noticias=sorted(itens.values(),key=lambda n:n["data"],reverse=True)[:40]
+    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat()),key=lambda n:n["data"],reverse=True)[:40]
     ARQUIVO.write_text(json.dumps({"noticias":noticias},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
