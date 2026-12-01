@@ -39,6 +39,30 @@ def main():
             cache[u]={'titulo':label,'paginas':rows,'sem_texto':unread}
             added+=1
         except Exception as e: errors.append(label+': '+str(e))
+    # SAPL: normas legislativas, sem depender do download dos PDFs.
+    sapl='https://sapl.portofeliz.sp.leg.br'
+    try:
+        for page in range(1,6):
+            response=session.get(sapl+'/api/norma/normajuridica/',params={'page':page},timeout=30)
+            response.raise_for_status()
+            data=response.json()
+            for item in data['results']:
+                title=item.get('__str__') or 'Norma '+str(item['id'])
+                detail=item.get('link_detail_backend') or '/norma/'+str(item['id'])
+                link=urljoin(sapl,detail)
+                if urlparse(link).hostname!='sapl.portofeliz.sp.leg.br': continue
+                t=title+' — '+(item.get('ementa') or '')
+                cats=['Leis e decretos'] if re.search(r'\b(lei|decreto)\b',norm(title)) else []
+                cats=list(dict.fromkeys(cats+[k for k,v in patterns.items() if re.search(v,norm(t))]))
+                if not cats: continue
+                entry={'titulo':'Câmara Municipal — '+title,'paginas':[{'pagina':1,'categorias':cats,'texto':t}],'sem_texto':0}
+                if cache.get(link)!=entry:
+                    cache[link]=entry
+                    added+=1
+            if not data.get('pagination',{}).get('next_page'): break
+        print('Consulta SAPL concluída.')
+    except Exception as e:
+        errors.append('Consulta SAPL indisponível: '+str(e))
     now=datetime.now(timezone.utc).isoformat()
     if not cache: errors.append('Nenhuma edição pôde ser lida até o momento.')
     for warning in errors: print('::warning::'+warning)
