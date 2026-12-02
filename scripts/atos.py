@@ -25,8 +25,7 @@ def main():
         if urlparse(u).scheme=='https' and urlparse(u).path.lower().endswith('.pdf') and 'diario oficial' in norm(label): links[u]=label
     if not links: errors.append('Nenhuma edição disponível para consulta nesta execução.')
     added=0
-    for u,label in list(links.items())[:20]:
-        if u in cache: continue
+    for u,label in [(u,label) for u,label in links.items() if u not in cache][:20]:
         try:
             p=session.get(u,timeout=60); p.raise_for_status(); reader=PdfReader(io.BytesIO(p.content)); rows=[]; unread=0
             for i,page in enumerate(reader.pages,1):
@@ -42,7 +41,7 @@ def main():
     # SAPL: normas legislativas, sem depender do download dos PDFs.
     sapl='https://sapl.portofeliz.sp.leg.br'
     try:
-        for page in range(1,6):
+        for page in range(1,101):
             response=session.get(sapl+'/api/norma/normajuridica/',params={'page':page},timeout=30)
             response.raise_for_status()
             data=response.json()
@@ -59,7 +58,10 @@ def main():
                 if cache.get(link)!=entry:
                     cache[link]=entry
                     added+=1
-            if not data.get('pagination',{}).get('next_page'): break
+            if not data.get('results'): break
+            if not (data.get('next') or data.get('pagination',{}).get('next_page')): break
+        else:
+            errors.append('SAPL: limite de 100 páginas atingido; acervo histórico pode estar incompleto.')
         print('Consulta SAPL concluída.')
     except Exception as e:
         errors.append('Consulta SAPL indisponível: '+str(e))
