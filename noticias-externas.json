@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "titulo": "Projeto que proíbe cotas em seleção para residência médica vai à CAS",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/projeto-que-proibe-cotas-em-selecao-para-residencia-medica-vai-a-cas",
+      "fonte": "Senado Federal",
+      "data": "2026-12-02T15:26:44+00:00"
+    },
+    {
+      "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
+      "fonte": "Senado Federal",
+      "data": "2026-12-02T15:06:07+00:00"
+    },
+    {
+      "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+      "fonte": "Senado Federal",
+      "data": "2026-12-02T14:03:52+00:00"
+    },
+    {
       "titulo": "Áudio: CAS pode votar projeto que regulamenta o trabalho em telemarketing",
       "url": "https://www12.senado.leg.br/noticias/audios/2026/12/cas-pode-votar-projeto-que-regulamenta-o-trabalho-em-telemarketing",
       "fonte": "Senado Federal",
