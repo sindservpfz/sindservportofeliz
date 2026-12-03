@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Modificado no Senado, Estatuto do Aprendiz volta para a Câmara",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/modificado-no-senado-estatuto-do-aprendiz-volta-para-a-camara",
+      "fonte": "Senado Federal",
+      "data": "2026-12-03T01:00:19+00:00"
+    },
+    {
       "titulo": "Impasse sobre multa aos postos adia votação do Desenrola 3.0 em comissão",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/impasse-sobre-multa-aos-postos-adia-votacao-do-desenrola-3-0-em-comissao",
       "fonte": "Senado Federal",
