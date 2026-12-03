@@ -12,7 +12,7 @@ jobs:
   atualizar:
     runs-on: ubuntu-latest
     env:
-      GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+      GA4_PROPERTY_ID: '565701182'
       GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
     steps:
       - uses: actions/checkout@v4
