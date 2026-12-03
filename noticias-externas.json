@@ -1,6 +1,12 @@
 {
   "noticias": [
     {
+      "titulo": "Em sessão especial, biomédicos pedem reconhecimento e piso salarial nacional",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/03/em-sessao-especial-biomedicos-pedem-reconhecimento-e-piso-salarial-nacional",
+      "fonte": "Senado Federal",
+      "data": "2026-12-03T21:10:54+00:00"
+    },
+    {
       "titulo": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
       "url": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
       "fonte": "Agência Câmara",
