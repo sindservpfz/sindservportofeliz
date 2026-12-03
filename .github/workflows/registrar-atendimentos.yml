@@ -1,0 +1,60 @@
+name: Registrar atendimentos mensais
+on:
+  workflow_dispatch:
+    inputs:
+      mes:
+        description: 'Mês (AAAA-MM), a partir de 2026-12'
+        required: true
+        type: string
+      presencial:
+        description: 'Total presencial no mês'
+        required: true
+        type: number
+      whatsapp:
+        description: 'Total WhatsApp no mês'
+        required: true
+        type: number
+      juridico:
+        description: 'Total de primeiros atendimentos jurídicos no mês'
+        required: true
+        type: number
+permissions:
+  contents: write
+concurrency:
+  group: registrar-atendimentos
+  cancel-in-progress: false
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar e atualizar totais mensais
+        env:
+          MES: ${{ inputs.mes }}
+          PRESENCIAL: ${{ inputs.presencial }}
+          WHATSAPP: ${{ inputs.whatsapp }}
+          JURIDICO: ${{ inputs.juridico }}
+        run: |
+          python3 - <<'PY'
+          import os, json, re, datetime
+          from pathlib import Path
+          mes = os.environ['MES']
+          if not re.fullmatch(r'\d{4}-(0[1-9]|1[0-2])', mes) or mes < '2026-12' or mes > datetime.date.today().strftime('%Y-%m'):
+              raise ValueError('Mês inválido')
+          row = {'mes': mes}
+          for key in ('presencial', 'whatsapp', 'juridico'):
+              value = os.environ[key.upper()]
+              if not re.fullmatch(r'[0-9]+', value):
+                  raise ValueError('Informe um inteiro não negativo')
+              row[key] = int(value)
+          p = Path('dados/atendimentos.json')
+          data = json.loads(p.read_text())
+          data['registros_reais'] = sorted([r for r in data['registros_reais'] if r['mes'] != mes] + [row], key=lambda r:r['mes'])
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n')
+          PY
+      - name: Salvar registro
+        run: |
+          git config user.name 'SindServ Automação'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dados/atendimentos.json
+          git diff --cached --quiet || (git commit -m "Atualizar atendimentos mensais" && git push)
