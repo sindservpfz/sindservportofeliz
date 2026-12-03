@@ -12,12 +12,16 @@ FONTES = [
  ("Prefeitura de Porto Feliz", "https://ecrie20.com.br/portofeliz.sp.gov.br/feed.xml", ("portofeliz.sp.gov.br","www.portofeliz.sp.gov.br")),
  ("Planalto", "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS", ("www.gov.br","gov.br")),
  ("PortoPrev", "https://ecrie20.com.br/portoprev.portofeliz.sp.gov.br/feed.xml", ("portoprev.portofeliz.sp.gov.br","www.portoprev.portofeliz.sp.gov.br")),
+ ("Ministério da Previdência", "https://www.gov.br/previdencia/pt-br/noticias/RSS", ("www.gov.br","gov.br")),
+ ("RPPS", "https://www.gov.br/previdencia/pt-br/assuntos/rpps/copy_of_mais-destaques/RSS", ("www.gov.br","gov.br")),
+ ("Ministério da Gestão", "https://www.gov.br/gestao/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
+ ("Ministério da Educação", "https://www.gov.br/mec/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
 ]
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
 def relevante(s):
-    return bool(re.search(r"servidor(?:a|es|as)?(?:\\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico", normal(s)))
+    return bool(re.search(r"servidor(?:a|es|as)?(?:\\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|rpps|comprev|gescon|cadprev|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico", normal(s)))
 def main():
     dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
