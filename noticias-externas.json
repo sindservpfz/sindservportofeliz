@@ -1,106 +1,16 @@
 {
   "noticias": [
     {
-      "titulo": "Modificado no Senado, Estatuto do Aprendiz volta para a Câmara",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/modificado-no-senado-estatuto-do-aprendiz-volta-para-a-camara",
-      "fonte": "Senado Federal",
-      "data": "2026-12-03T01:00:19+00:00"
-    },
-    {
-      "titulo": "Impasse sobre multa aos postos adia votação do Desenrola 3.0 em comissão",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/impasse-sobre-multa-aos-postos-adia-votacao-do-desenrola-3-0-em-comissao",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T21:58:02+00:00"
-    },
-    {
-      "titulo": "Novo centro cultural do Senado pode ganhar o nome de Eunício Oliveira",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/novo-centro-cultural-do-senado-pode-ganhar-o-nome-de-eunicio-oliveira",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T21:03:41+00:00"
-    },
-    {
-      "titulo": "Vai à Câmara incentivo a creches nas universidades e institutos federais",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/vai-a-camara-incentivo-a-creches-nas-universidades-e-institutos-federais",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T20:38:25+00:00"
-    },
-    {
-      "titulo": "Davi: indicação para o STF fica para 2027",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/davi-indicacao-para-o-stf-fica-para-2027",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T20:26:55+00:00"
-    },
-    {
-      "titulo": "CDH encaminha ao Executivo sugestão que prevê reposição anual dos servidores",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cdh-encaminha-ao-executivo-sugestao-que-preve-reposicao-anual-dos-servidores",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T19:24:00+00:00"
-    },
-    {
-      "titulo": "Projeto que proíbe cotas em seleção para residência médica vai à CAS",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/projeto-que-proibe-cotas-em-selecao-para-residencia-medica-vai-a-cas",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T15:26:44+00:00"
-    },
-    {
-      "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T15:06:07+00:00"
-    },
-    {
-      "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T14:03:52+00:00"
-    },
-    {
-      "titulo": "Áudio: CAS pode votar projeto que regulamenta o trabalho em telemarketing",
-      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/cas-pode-votar-projeto-que-regulamenta-o-trabalho-em-telemarketing",
-      "fonte": "Senado Federal",
-      "data": "2026-12-02T12:11:18+00:00"
-    },
-    {
-      "titulo": "Áudio: Projeto prevê remoção e licença remunerada a servidoras vítimas de violência",
-      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-preve-remocao-e-licenca-remunerada-a-servidoras-vitimas-de-violencia",
-      "fonte": "Senado Federal",
-      "data": "2026-12-01T19:30:14+00:00"
-    },
-    {
       "titulo": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
       "url": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
       "fonte": "Agência Câmara",
       "data": "2026-11-30T18:18:00+00:00"
     },
     {
-      "titulo": "Eunício Oliveira deixa trajetória de destaque na política nacional",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional",
-      "fonte": "Senado Federal",
-      "data": "2026-11-30T14:41:54+00:00"
-    },
-    {
-      "titulo": "Lei homenageia engenheiro piauiense",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-homenageia-engenheiro-piauiense",
-      "fonte": "Senado Federal",
-      "data": "2026-11-30T13:47:47+00:00"
-    },
-    {
       "titulo": "Áudio: Projeto estabelece piso salarial de engenharia, agronomia e geociências",
       "url": "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias",
       "fonte": "Senado Federal",
       "data": "2026-11-30T11:23:22+00:00"
-    },
-    {
-      "titulo": "Emendas à LDO de 2027 tentam proteger programas e mudar a meta fiscal",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/27/emendas-a-ldo-de-2027-tentam-proteger-programas-e-mudar-a-meta-fiscal",
-      "fonte": "Senado Federal",
-      "data": "2026-11-27T18:06:03+00:00"
-    },
-    {
-      "titulo": "Câmara Municipal realiza a 30ª Sessão Ordinária de 2026",
-      "url": "https://www.portofeliz.sp.leg.br/institucional/noticias/camara-municipal-realiza-a-30a-sessao-ordinaria-de-2026",
-      "fonte": "Câmara Municipal de Porto Feliz",
-      "data": "2026-11-19T16:47:09+00:00"
     }
   ]
 }
