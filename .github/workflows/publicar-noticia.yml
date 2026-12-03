@@ -1,0 +1,61 @@
+name: Publicar notícia do SindServ
+on:
+  workflow_dispatch:
+    inputs:
+      titulo:
+        description: Título da notícia
+        required: true
+        type: string
+      categoria:
+        description: Categoria
+        type: choice
+        options: [Notícias, Comunicados, Convênios, Eventos]
+        required: true
+      conteudo:
+        description: Texto da notícia
+        required: true
+        type: string
+      imagem:
+        description: Link HTTPS da imagem (opcional)
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: publicar-noticias
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar e cadastrar notícia
+        env:
+          TITULO: ${{ inputs.titulo }}
+          CATEGORIA: ${{ inputs.categoria }}
+          CONTEUDO: ${{ inputs.conteudo }}
+          IMAGEM: ${{ inputs.imagem }}
+        run: |
+          python3 - <<'PY'
+          import json, os, uuid, datetime
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          titulo, categoria, conteudo, imagem = [os.environ[k].strip() for k in ('TITULO','CATEGORIA','CONTEUDO','IMAGEM')]
+          if not titulo or len(titulo)>200 or not conteudo or len(conteudo)>20000:
+              raise ValueError('Título ou conteúdo inválido')
+          if categoria not in ('Notícias','Comunicados','Convênios','Eventos'):
+              raise ValueError('Categoria inválida')
+          if imagem and (urlsplit(imagem).scheme!='https' or not urlsplit(imagem).hostname):
+              raise ValueError('Use um link HTTPS de imagem')
+          p=Path('dados/noticias-sindicato.json')
+          d=json.loads(p.read_text())
+          d['noticias'].insert(0,dict(id=str(uuid.uuid4()),titulo=titulo,categoria=categoria,conteudo=conteudo,imagem=imagem,data=datetime.datetime.now(datetime.timezone.utc).isoformat()))
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Salvar notícia
+        run: |
+          git config user.name 'SindServ Automação'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dados/noticias-sindicato.json
+          git commit -m "Publicar notícia institucional"
+          git push
