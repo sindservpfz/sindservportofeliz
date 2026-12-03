@@ -1,0 +1,75 @@
+name: Gerenciar notícia do SindServ
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: Identificador da notícia
+        required: true
+        type: string
+      operacao:
+        description: Operação
+        required: true
+        type: choice
+        options: [Editar, Excluir]
+      titulo:
+        description: Novo título (deixe vazio para manter)
+        type: string
+      conteudo:
+        description: Novo texto (deixe vazio para manter)
+        type: string
+      imagem:
+        description: Novo link HTTPS ou REMOVER
+        type: string
+      confirmar:
+        description: Confirmar exclusão
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: publicar-noticias
+  cancel-in-progress: false
+jobs:
+  gerenciar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar notícia
+        env:
+          ID: ${{ inputs.id }}
+          OP: ${{ inputs.operacao }}
+          TITULO: ${{ inputs.titulo }}
+          CONTEUDO: ${{ inputs.conteudo }}
+          IMAGEM: ${{ inputs.imagem }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+        run: |
+          python3 - <<'PY'
+          import os,json
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          p=Path('dados/noticias-sindicato.json')
+          d=json.loads(p.read_text())
+          n=next((n for n in d['noticias'] if n['id']==os.environ['ID'].strip()),None)
+          if n is None: raise ValueError('Notícia não encontrada')
+          if os.environ['OP']=='Excluir':
+              if os.environ['CONFIRMAR']!='true': raise ValueError('Confirme a exclusão')
+              d['noticias'].remove(n)
+          elif os.environ['OP']=='Editar':
+              for k,limit in [('titulo',200),('conteudo',20000)]:
+                  v=os.environ[k.upper()].strip()
+                  if len(v)>limit: raise ValueError('Texto excede limite')
+                  if v: n[k]=v
+              v=os.environ['IMAGEM'].strip()
+              if v=='REMOVER': n['imagem']=''
+              elif v:
+                  if urlsplit(v).scheme!='https' or not urlsplit(v).hostname: raise ValueError('Link inválido')
+                  n['imagem']=v
+          else: raise ValueError('Operação inválida')
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Salvar
+        run: |
+          git config user.name 'SindServ Automação'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dados/noticias-sindicato.json
+          git diff --cached --quiet || (git commit -m "Gerenciar notícia institucional" && git push)
