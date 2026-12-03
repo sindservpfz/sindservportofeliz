@@ -17,7 +17,7 @@ ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
 def relevante(s):
-    return bool(re.search(r"servidor(?:es)? (?:public|municip|estadu|federa)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|magisterio|guarda(?:s)? municip|reajuste salarial|plano de carreira|concurso publico", normal(s)))
+    return bool(re.search(r"servidor(?:a|es|as)?(?:\\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico", normal(s)))
 def main():
     dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
@@ -39,7 +39,7 @@ def main():
                 link=(item.get("link") or "").strip()
                 u=urlsplit(link)
                 if not titulo or u.hostname not in hosts or u.scheme not in ("http","https"): continue
-                if not relevante(titulo+" "+resumo): continue
+                if not relevante(titulo): continue
                 dt=item.get("published_parsed") or item.get("updated_parsed")
                 if not dt: continue
                 data=datetime.fromtimestamp(calendar.timegm(dt),timezone.utc)
@@ -50,6 +50,6 @@ def main():
             print(f"{fonte}: {len(feed.entries)} entradas recebidas, {aceitas} relevantes")
         except Exception as erro: print(f"{fonte}: {erro}")
     if not sucesso: raise SystemExit("Nenhuma fonte respondeu com RSS válido; arquivo preservado.")
-    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat()),key=lambda n:n["data"],reverse=True)[:40]
+    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"])),key=lambda n:n["data"],reverse=True)[:40]
     ARQUIVO.write_text(json.dumps({"noticias":noticias},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
