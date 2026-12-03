@@ -6,7 +6,27 @@
       "visualizacoes": 126,
       "visitantes_ativos": 2,
       "aberturas_convenios": 1,
-      "acessos_servicos": 0
+      "acessos_servicos": 0,
+      "beneficios": {
+        "volus-elo": 0,
+        "totalpass": 0,
+        "famo": 0,
+        "constal-saude": 0,
+        "constal-habitacao": 0,
+        "banco-alfa": 0,
+        "juridico": 0,
+        "salao-servidor": 0
+      },
+      "servicos": {
+        "whatsapp": 0,
+        "area_associado": 0,
+        "filiacao": 0,
+        "holerite_prefeitura": 0,
+        "holerite_portoprev": 0,
+        "holerite_saae": 0,
+        "convenios": 0
+      },
+      "cliques_portal": {}
     }
   ]
 }
