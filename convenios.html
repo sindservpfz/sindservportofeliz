@@ -18,4 +18,4 @@ function message(){return "Olá! Tenho interesse no convênio "+current.name+" d
 document.getElementById("interest").addEventListener("submit",e=>{e.preventDefault();if(!current)return;registrarEvento("interesse_whatsapp",current.id);window.open("https://wa.me/5515991870168?text="+encodeURIComponent(message()),"_blank","noopener")});
 document.getElementById("mail").addEventListener("click",e=>{if(!current)return;e.preventDefault();const f=document.getElementById("interest");if(!f.reportValidity())return;registrarEvento("interesse_email",current.id);location.href="mailto:sindservpfz@gmail.com?subject="+encodeURIComponent("Interesse em convênio — "+current.name)+"&body="+encodeURIComponent(message())});
 const hash=decodeURIComponent(location.hash.slice(1));if(items.some(x=>x.id===hash))show(hash);
-</script></body></html>
+</script><script src="scripts/analytics-servicos.js" defer></script></body></html>
