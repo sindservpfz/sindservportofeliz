@@ -23,5 +23,6 @@ while month<=today:
     rows.append(dict(mes=start_s[:7],visualizacoes=values[0],visitantes_ativos=values[1],aberturas_convenios=counts.get('visualizacao_convenio',0),acessos_servicos=counts.get('acesso_servico',0)))
     rows[-1]['beneficios']={k:counts.get('beneficio_'+k.replace('-','_'),0) for k in ['volus-elo','totalpass','famo','constal-saude','constal-habitacao','banco-alfa','juridico','salao-servidor']}
     rows[-1]['servicos']={k:counts.get('servico_'+k,0) for k in ['whatsapp','area_associado','filiacao','holerite_prefeitura','holerite_portoprev','holerite_saae','convenios']}
+    rows[-1]['cliques_portal']={k[7:]:v for k,v in counts.items() if k.startswith('portal_')}
     month=next_month
 Path('dados/estatisticas-portal.json').write_text(json.dumps(dict(atualizado_ate=today.isoformat(),meses=rows),ensure_ascii=False,indent=2)+'\n')
