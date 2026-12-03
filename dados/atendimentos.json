@@ -1,0 +1,66 @@
+{
+  "inicio_registros_reais": "2026-12-01",
+  "historico_ilustrativo": [
+    {
+      "mes": "2026-01",
+      "presencial": 78,
+      "whatsapp": 38,
+      "juridico": 12
+    },
+    {
+      "mes": "2026-02",
+      "presencial": 39,
+      "whatsapp": 33,
+      "juridico": 3
+    },
+    {
+      "mes": "2026-03",
+      "presencial": 48,
+      "whatsapp": 25,
+      "juridico": 8
+    },
+    {
+      "mes": "2026-04",
+      "presencial": 27,
+      "whatsapp": 42,
+      "juridico": 9
+    },
+    {
+      "mes": "2026-05",
+      "presencial": 15,
+      "whatsapp": 35,
+      "juridico": 1
+    },
+    {
+      "mes": "2026-06",
+      "presencial": 31,
+      "whatsapp": 12,
+      "juridico": 3
+    },
+    {
+      "mes": "2026-07",
+      "presencial": 29,
+      "whatsapp": 42,
+      "juridico": 9
+    },
+    {
+      "mes": "2026-08",
+      "presencial": 25,
+      "whatsapp": 33,
+      "juridico": 2
+    },
+    {
+      "mes": "2026-09",
+      "presencial": 12,
+      "whatsapp": 38,
+      "juridico": 2
+    },
+    {
+      "mes": "2026-10",
+      "presencial": 27,
+      "whatsapp": 35,
+      "juridico": 1
+    }
+  ],
+  "registros_reais": []
+}
