@@ -1,17 +1,17 @@
 {
-  "atualizado_ate": "2026-12-02",
+  "atualizado_ate": "2026-12-03",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 126,
-      "visitantes_ativos": 2,
-      "aberturas_convenios": 1,
-      "acessos_servicos": 0,
+      "visualizacoes": 287,
+      "visitantes_ativos": 3,
+      "aberturas_convenios": 8,
+      "acessos_servicos": 4,
       "beneficios": {
-        "volus-elo": 0,
+        "volus-elo": 1,
         "totalpass": 0,
         "famo": 0,
-        "constal-saude": 0,
+        "constal-saude": 2,
         "constal-habitacao": 0,
         "banco-alfa": 0,
         "juridico": 0,
@@ -21,12 +21,18 @@
         "whatsapp": 0,
         "area_associado": 0,
         "filiacao": 0,
-        "holerite_prefeitura": 0,
+        "holerite_prefeitura": 2,
         "holerite_portoprev": 0,
         "holerite_saae": 0,
-        "convenios": 0
+        "convenios": 2
       },
-      "cliques_portal": {}
+      "cliques_portal": {
+        "sindserv_em_acao": 4,
+        "holerite_prefeitura": 2,
+        "constal_saude": 1,
+        "convenios": 1,
+        "outro_botao": 1
+      }
     }
   ]
 }
