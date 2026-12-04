@@ -1,0 +1,8 @@
+{
+  "name": "sindserv-admin",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true
+}
