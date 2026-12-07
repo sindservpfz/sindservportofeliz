@@ -1,3 +1,4 @@
+// Publicação automatizada: validação da integração GitHub e Cloudflare.
 import { authorized } from "./access.js";
 
 function b64url(bytes) {
