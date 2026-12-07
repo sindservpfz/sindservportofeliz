@@ -1,3 +1,5 @@
+import { authorized } from "./access.js";
+
 function b64url(bytes) {
   return btoa(String.fromCharCode(...bytes))
     .replace(/\+/g, "-")
@@ -15,6 +17,12 @@ function der(tag, bytes) {
 
 export default {
   async fetch(request, env) {
+    if (!await authorized(request, env)) {
+      return Response.json({erro: "Acesso não autorizado"}, {status: 403, headers: {"Cache-Control": "no-store"}});
+    }
+    if (request.method !== "GET") {
+      return new Response(null, {status: 405, headers: {Allow: "GET", "Cache-Control": "no-store"}});
+    }
     try {
       const pem = env.GITHUB_PRIVATE_KEY.trim();
       let key = Uint8Array.from(
@@ -72,8 +80,9 @@ export default {
       return Response.json({
         sistema: "SindServ Porto Feliz",
         github: response.ok ? "Conectado" : "Falha",
-        status: response.status
-      });
+        status: response.status,
+        acesso: "Autorizado"
+      }, {status: response.ok ? 200 : 502, headers: {"Cache-Control": "no-store"}});
 
     } catch {
       return Response.json({
