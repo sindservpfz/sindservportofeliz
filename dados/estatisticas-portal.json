@@ -1,9 +1,9 @@
 {
-  "atualizado_ate": "2026-12-05",
+  "atualizado_ate": "2026-12-06",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 389,
+      "visualizacoes": 393,
       "visitantes_ativos": 4,
       "aberturas_convenios": 16,
       "acessos_servicos": 25,
@@ -32,8 +32,8 @@
         "sindserv_em_acao": 8,
         "holerite_prefeitura": 5,
         "holerite_portoprev": 4,
+        "inicio": 4,
         "facebook": 3,
-        "inicio": 3,
         "area_associado": 2,
         "constal_saude": 2,
         "holerite_saae": 2,
