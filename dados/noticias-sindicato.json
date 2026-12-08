@@ -1,6 +1,14 @@
 {
   "noticias": [
     {
+      "id": "d11df4ea-6405-4bb1-ad0e-48273ee703a6",
+      "titulo": "Comunicado de teste do SindServ",
+      "categoria": "Notícias",
+      "conteudo": "Comunicado de teste do SindServ 01",
+      "imagem": "",
+      "data": "2026-12-08T16:47:16.933579+00:00"
+    },
+    {
       "id": "ed2d64ee-e704-41a9-b707-748b3a68750d",
       "titulo": "Convênios",
       "categoria": "Notícias",
