@@ -6,6 +6,10 @@ on:
         description: 'Simular sem salvar'
         type: boolean
         default: true
+      dia:
+        description: 'Data diária opcional (AAAA-MM-DD); vazio para total mensal'
+        type: string
+        default: ''
       mes:
         description: 'Mês (AAAA-MM), a partir de 2026-12'
         required: true
@@ -34,6 +38,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validar e atualizar totais mensais
         env:
+          DIA: ${{ inputs.dia }}
           MES: ${{ inputs.mes }}
           PRESENCIAL: ${{ inputs.presencial }}
           WHATSAPP: ${{ inputs.whatsapp }}
@@ -53,6 +58,22 @@ jobs:
               row[key] = int(value)
           p = Path('dados/atendimentos.json')
           data = json.loads(p.read_text())
+          dia = os.environ['DIA']
+          keys = ('presencial', 'whatsapp', 'juridico')
+          daily = data.setdefault('registros_diarios', {})
+          bases = data.setdefault('saldos_iniciais', {})
+          if dia:
+              from zoneinfo import ZoneInfo
+              today = datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).date()
+              if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', dia) or dia[:7] != mes or datetime.date.fromisoformat(dia) > today:
+                  raise ValueError('Data diária inválida')
+              if mes not in bases:
+                  previous = next((r for r in data['registros_reais'] if r['mes'] == mes), {})
+                  bases[mes] = {k: previous.get(k, 0) for k in keys}
+              daily[dia] = {k: row[k] for k in keys}
+              row = {'mes': mes, **{k: bases[mes][k] + sum(v[k] for d,v in daily.items() if d.startswith(mes+'-')) for k in keys}}
+          elif mes in bases or any(d.startswith(mes+'-') for d in daily):
+              raise ValueError('Mês com controle diário: utilize os lançamentos diários')
           data['registros_reais'] = sorted([r for r in data['registros_reais'] if r['mes'] != mes] + [row], key=lambda r:r['mes'])
           p.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n')
           PY
