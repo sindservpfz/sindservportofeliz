@@ -68,5 +68,12 @@
       "juridico": 1
     }
   ],
-  "registros_reais": []
+  "registros_reais": [
+    {
+      "mes": "2026-12",
+      "presencial": 3,
+      "whatsapp": 6,
+      "juridico": 0
+    }
+  ]
 }
