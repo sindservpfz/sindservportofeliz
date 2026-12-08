@@ -2,6 +2,10 @@ name: Gerenciar notícia do SindServ
 on:
   workflow_dispatch:
     inputs:
+      simular:
+        description: Simular sem salvar alterações
+        type: boolean
+        default: true
       id:
         description: Identificador da notícia
         required: true
@@ -67,7 +71,11 @@ jobs:
           else: raise ValueError('Operação inválida')
           p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
           PY
+      - name: Resultado da simulação
+        if: ${{ inputs.simular }}
+        run: echo 'Simulação concluída. Nenhuma alteração será enviada ao repositório.'
       - name: Salvar
+        if: ${{ !inputs.simular }}
         run: |
           git config user.name 'SindServ Automação'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
