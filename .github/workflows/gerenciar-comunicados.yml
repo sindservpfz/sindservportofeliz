@@ -1,0 +1,83 @@
+name: Gerenciar comunicados do SindServ
+on:
+  workflow_dispatch:
+    inputs:
+      simular:
+        type: boolean
+        default: true
+      operacao:
+        type: choice
+        options: [Publicar, Editar, Excluir]
+        required: true
+      id:
+        type: string
+      titulo:
+        type: string
+      categoria:
+        type: string
+      conteudo:
+        type: string
+      validade:
+        type: string
+      confirmar:
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: gerenciar-comunicados
+  cancel-in-progress: false
+jobs:
+  gerenciar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar e preparar comunicado
+        env:
+          OPERACAO: ${{ inputs.operacao }}
+          ID: ${{ inputs.id }}
+          TITULO: ${{ inputs.titulo }}
+          CATEGORIA: ${{ inputs.categoria }}
+          CONTEUDO: ${{ inputs.conteudo }}
+          VALIDADE: ${{ inputs.validade }}
+          SIMULAR: ${{ inputs.simular }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+        run: |
+          python3 - <<'PY'
+          import os, json, datetime, uuid
+          from pathlib import Path
+          op, ident, titulo, categoria, conteudo, validade = [os.environ[k].strip() for k in ('OPERACAO','ID','TITULO','CATEGORIA','CONTEUDO','VALIDADE')]
+          if op not in ('Publicar','Editar','Excluir'):
+              raise ValueError('Operação inválida')
+          if os.environ['SIMULAR'] != 'true' and os.environ['CONFIRMAR'] != 'true':
+              raise ValueError('Confirmação necessária')
+          p = Path('dados/comunicados.json')
+          d = json.loads(p.read_text()) if p.exists() else {'comunicados': []}
+          rows = d['comunicados']
+          old = next((r for r in rows if r['id'] == ident), None)
+          if op != 'Publicar' and not old:
+              raise ValueError('Comunicado não encontrado')
+          if op == 'Excluir':
+              rows.remove(old)
+          else:
+              if not titulo or len(titulo)>150 or not conteudo or len(conteudo)>5000:
+                  raise ValueError('Título ou conteúdo inválido')
+              if categoria not in ('Aviso geral','Horários e feriados','Assembleia','Benefícios','Urgente'):
+                  raise ValueError('Categoria inválida')
+              if validade and datetime.date.fromisoformat(validade).isoformat() != validade:
+                  raise ValueError('Validade inválida')
+              now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+              row = dict(id=old['id'] if old else str(uuid.uuid4()), titulo=titulo, categoria=categoria, conteudo=conteudo, validade=validade, data=old['data'] if old else now, atualizado=now)
+              if old:
+                  rows[rows.index(old)] = row
+              else:
+                  rows.insert(0,row)
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Salvar comunicado
+        if: ${{ !inputs.simular }}
+        run: |
+          git config user.name 'SindServ Automação'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dados/comunicados.json
+          git diff --cached --quiet || (git commit -m "Atualizar comunicados institucionais" && git push)
