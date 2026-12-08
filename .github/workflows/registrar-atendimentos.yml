@@ -2,6 +2,10 @@ name: Registrar atendimentos mensais
 on:
   workflow_dispatch:
     inputs:
+      simular:
+        description: 'Simular sem salvar'
+        type: boolean
+        default: true
       mes:
         description: 'Mês (AAAA-MM), a partir de 2026-12'
         required: true
@@ -52,7 +56,11 @@ jobs:
           data['registros_reais'] = sorted([r for r in data['registros_reais'] if r['mes'] != mes] + [row], key=lambda r:r['mes'])
           p.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n')
           PY
+      - name: Resultado da simulação
+        if: ${{ inputs.simular }}
+        run: echo 'Simulação concluída sem salvar registros.'
       - name: Salvar registro
+        if: ${{ !inputs.simular }}
         run: |
           git config user.name 'SindServ Automação'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
