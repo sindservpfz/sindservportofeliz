@@ -1,6 +1,14 @@
 {
   "noticias": [
     {
+      "id": "476da622-1120-4105-bf4b-0a0f7fea3891",
+      "titulo": "Brindes de Natal!",
+      "categoria": "Notícias",
+      "conteudo": "Venha retirar!!",
+      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/a01986ca943815da61ed3dc4122ebde40a83028051befddb998aab06e3dfa0ff.webp",
+      "data": "2026-12-09T17:02:29.460655+00:00"
+    },
+    {
       "id": "ed2d64ee-e704-41a9-b707-748b3a68750d",
       "titulo": "Convênios",
       "categoria": "Notícias",
