@@ -72,7 +72,7 @@
     {
       "mes": "2026-12",
       "presencial": 6,
-      "whatsapp": 10,
+      "whatsapp": 9,
       "juridico": 2
     }
   ],
@@ -84,7 +84,7 @@
     },
     "2026-12-09": {
       "presencial": 2,
-      "whatsapp": 3,
+      "whatsapp": 2,
       "juridico": 2
     }
   },
