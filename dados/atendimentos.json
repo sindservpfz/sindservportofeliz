@@ -71,9 +71,9 @@
   "registros_reais": [
     {
       "mes": "2026-12",
-      "presencial": 4,
-      "whatsapp": 7,
-      "juridico": 0
+      "presencial": 6,
+      "whatsapp": 10,
+      "juridico": 2
     }
   ],
   "registros_diarios": {
@@ -83,9 +83,9 @@
       "juridico": 0
     },
     "2026-12-09": {
-      "presencial": 0,
-      "whatsapp": 0,
-      "juridico": 0
+      "presencial": 2,
+      "whatsapp": 3,
+      "juridico": 2
     }
   },
   "saldos_iniciais": {
