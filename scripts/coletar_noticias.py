@@ -16,12 +16,16 @@ FONTES = [
  ("RPPS", "https://www.gov.br/previdencia/pt-br/assuntos/rpps/copy_of_mais-destaques/RSS", ("www.gov.br","gov.br")),
  ("Ministério da Gestão", "https://www.gov.br/gestao/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
  ("Ministério da Educação", "https://www.gov.br/mec/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
+ ("Agência Câmara — Educação", "https://www.camara.leg.br/noticias/rss/dinamico/EDUCACAO", ("www.camara.leg.br","www2.camara.leg.br")),
+ ("Ministério da Saúde", "https://www.gov.br/saude/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
+ ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", ("agenciabrasil.ebc.com.br",)),
+ ("STJ", "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/RSS.aspx", ("www.stj.jus.br",)),
 ]
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
 def relevante(s):
-    return bool(re.search(r"servidor(?:a|es|as)?(?:\\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|rpps|comprev|gescon|cadprev|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico", normal(s)))
+    return bool(re.search(r"servidor(?:a|es|as)?(?:\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|rpps|comprev|gescon|cadprev|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico|enquadramento funcional|auxiliar(?:es)? de educacao|agentes? comunitarios? de saude|agentes? de combate a endemias|piso da enfermagem|licenca.premio|insalubridade|vale.alimentacao|negociacao coletiva", normal(s)))
 def main():
     dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
@@ -54,6 +58,6 @@ def main():
             print(f"{fonte}: {len(feed.entries)} entradas recebidas, {aceitas} relevantes")
         except Exception as erro: print(f"{fonte}: {erro}")
     if not sucesso: raise SystemExit("Nenhuma fonte respondeu com RSS válido; arquivo preservado.")
-    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"])),key=lambda n:n["data"],reverse=True)[:40]
+    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"])),key=lambda n:n["data"],reverse=True)[:100]
     ARQUIVO.write_text(json.dumps({"noticias":noticias},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
