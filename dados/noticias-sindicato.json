@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "010ad709-ae0d-452d-9b0e-ea674ca25962",
+      "titulo": "Nova Carteirinha do Sindicato!!",
+      "categoria": "Institucional",
+      "conteudo": "Nova carterinha do Sindicato, Solicite ja a sua!!!",
+      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/ece22b8f3008095f9a759fa2f58b08974cdc886e1367e754b9179a59ff217f91.png",
+      "documentos": [
+        {
+          "nome": "Carteirinha urias.pdf",
+          "url": "https://www.sindservportofeliz.com.br/documentos/admin/9f17c37ab2571f7b56088b438d7e20ba51af5486e3c23999ad975f6890955ff2.pdf"
+        }
+      ],
+      "data": "2026-12-10T15:33:20.681Z"
+    },
+    {
       "id": "5f160bff-1b87-40d0-9312-8ac167f5d420",
       "titulo": "Brindes de Natal!",
       "categoria": "Institucional",
