@@ -1,7 +1,9 @@
 import feedparser
 import calendar, json, re, unicodedata, urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import urlsplit, urlunsplit, urljoin
+from html.parser import HTMLParser
+from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
@@ -25,7 +27,75 @@ ARQUIVO = Path("noticias-externas.json")
 def normal(s):
     return unicodedata.normalize("NFKD", s.lower()).encode("ascii","ignore").decode()
 def relevante(s):
-    return bool(re.search(r"servidor(?:a|es|as)?(?:\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|rpps|comprev|gescon|cadprev|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico|enquadramento funcional|auxiliar(?:es)? de educacao|agentes? comunitarios? de saude|agentes? de combate a endemias|piso da enfermagem|licenca.premio|insalubridade|vale.alimentacao|negociacao coletiva", normal(s)))
+    return bool(re.search(r"servidor(?:a|es|as)?(?:\b)|funcionalismo|aposentad|aposentadoria|pensionista|previdencia|reforma administrativa|piso salarial|educacao infantil|portoprev|servico publico|regime proprio|rpps|comprev|gescon|cadprev|magisterio|guarda(?:s)? municip|reajuste salarial|reposicao salarial|plano de carreira|concurso publico|enquadramento funcional|auxiliar(?:es)? de educacao|agentes? comunitarios? de saude|agentes? de combate a endemias|piso da enfermagem|licenca.premio|insalubridade|vale.alimentacao|negociacao coletiva|prova de vida|conselhos? de gestao|conselhos? fiscal|holerite|reajuste de beneficios", normal(s)))
+PAGINAS = {
+    "Prefeitura de Porto Feliz": "https://portofeliz.sp.gov.br/noticias",
+    "PortoPrev": "https://portoprev.portofeliz.sp.gov.br/noticias",
+}
+
+class Pagina(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.textos = []
+        self.ignorar = 0
+        self.em_h1 = False
+        self.h1 = []
+    def handle_starttag(self, tag, attrs):
+        if tag == "h1": self.em_h1 = True
+        if tag in ("script", "style"): self.ignorar += 1
+        if tag == "a":
+            href = dict(attrs).get("href")
+            if href: self.links.append(href)
+    def handle_endtag(self, tag):
+        if tag == "h1": self.em_h1 = False
+        if tag in ("script", "style"): self.ignorar = max(0, self.ignorar-1)
+    def handle_data(self, data):
+        if not self.ignorar and data.strip():
+            self.textos.append(data.strip())
+            if self.em_h1: self.h1.append(data.strip())
+
+def ler_pagina(url, hosts):
+    req=urllib.request.Request(url,headers={"User-Agent":"SindServ-Porto-Feliz/1.0"})
+    with urllib.request.urlopen(req,timeout=15) as resp:
+        if urlsplit(resp.geturl()).hostname not in hosts:
+            raise ValueError("Redirecionamento fora do portal oficial")
+        raw=resp.read(2000000).decode(resp.headers.get_content_charset() or "utf-8",errors="replace")
+    p=Pagina()
+    p.feed(raw)
+    return p
+
+def coleta_municipal(fonte, hosts, limite):
+    base=PAGINAS[fonte]
+    pagina=ler_pagina(base,hosts)
+    links=[]
+    for href in pagina.links:
+        u=urlsplit(urljoin(base,href))
+        if u.scheme=="https" and u.hostname in hosts and re.fullmatch(r"/noticias/[^/]+/[^/]+/?",u.path):
+            link=urlunsplit(("https",u.hostname,u.path.rstrip("/"),"",""))
+            if link not in links: links.append(link)
+    if not links: raise ValueError("Nenhum link de materia identificado")
+    resultados=[]
+    lidas=0
+    for link in links[:12]:
+        try:
+            p=ler_pagina(link,hosts)
+            texto=" ".join(p.textos)
+            m=re.search(r"\b(\d{2}/\d{2}/\d{4})\s+às\s+(\d{1,2})h(\d{2})",texto)
+            if not m: continue
+            data=datetime.strptime(m[1]+" "+m[2]+":"+m[3],"%d/%m/%Y %H:%M").replace(tzinfo=ZoneInfo("America/Sao_Paulo")).astimezone(timezone.utc)
+            lidas+=1
+            if not limite<=data<=datetime.now(timezone.utc): continue
+            # Use only the article heading, not navigation or footer text.
+            titulo=" ".join(p.h1).strip()
+            if not titulo: continue
+            if not relevante(titulo): continue
+            resultados.append({"titulo":titulo,"url":link,"fonte":fonte,"data":data.isoformat()})
+        except Exception as erro:
+            print(f"::warning::{fonte}: materia nao lida: {erro}")
+    if not lidas: raise ValueError("Nenhuma materia com data verificavel")
+    return resultados,lidas
+
 def main():
     dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
@@ -62,8 +132,19 @@ def main():
             selecionadas+=aceitas
             print(f"{fonte}: {len(feed.entries)} entradas recebidas, {aceitas} relevantes")
         except Exception as erro:
+            print(f"::warning::{fonte}: RSS: {erro}")
+            if fonte in PAGINAS:
+                try:
+                    novos,lidas=coleta_municipal(fonte,hosts,limite)
+                    for n in novos: itens[n["url"]]=n
+                    sucesso+=1
+                    recebidas+=lidas
+                    selecionadas+=len(novos)
+                    print(f"{fonte}: HTML: {lidas} materias datadas, {len(novos)} relevantes")
+                    continue
+                except Exception as erro_html:
+                    print(f"::warning::{fonte}: HTML: {erro_html}")
             falhas+=1
-            print(f"::warning::{fonte}: {erro}")
     print(f"Diagnostico: {sucesso}/{len(FONTES)} fontes validas; {falhas} falhas; {recebidas} entradas; {selecionadas} selecionadas")
     if not sucesso: raise SystemExit("Nenhuma fonte respondeu com RSS válido; arquivo preservado.")
     noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"]+" "+n.get("resumo",""))),key=lambda n:n["data"],reverse=True)[:100]
