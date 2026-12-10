@@ -19,7 +19,7 @@ FONTES = [
  ("Agência Câmara — Educação", "https://www.camara.leg.br/noticias/rss/dinamico/EDUCACAO", ("www.camara.leg.br","www2.camara.leg.br")),
  ("Ministério da Saúde", "https://www.gov.br/saude/pt-br/assuntos/noticias/RSS", ("www.gov.br","gov.br")),
  ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", ("agenciabrasil.ebc.com.br",)),
- ("STJ", "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/RSS.aspx", ("www.stj.jus.br",)),
+ ("STJ", "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml", ("www.stj.jus.br",)),
 ]
 ARQUIVO = Path("noticias-externas.json")
 def normal(s):
@@ -30,6 +30,9 @@ def main():
     dados=json.loads(ARQUIVO.read_text(encoding="utf-8")) if ARQUIVO.exists() else {"noticias":[]}
     itens={n["url"]:n for n in dados["noticias"]}
     sucesso=0
+    falhas=0
+    recebidas=0
+    selecionadas=0
     limite=datetime.now(timezone.utc)-timedelta(days=60)
     for fonte,url,hosts in FONTES:
         try:
@@ -40,6 +43,7 @@ def main():
             if not feed.version or not feed.entries:
                 raise ValueError("Resposta sem feed reconhecido: "+str(feed.get("bozo_exception","")))
             sucesso+=1
+            recebidas+=len(feed.entries)
             aceitas=0
             for item in feed.entries:
                 titulo=(item.get("title") or "").strip()
@@ -47,17 +51,21 @@ def main():
                 link=(item.get("link") or "").strip()
                 u=urlsplit(link)
                 if not titulo or u.hostname not in hosts or u.scheme not in ("http","https"): continue
-                if not relevante(titulo): continue
+                if not relevante(titulo+" "+resumo): continue
                 dt=item.get("published_parsed") or item.get("updated_parsed")
                 if not dt: continue
                 data=datetime.fromtimestamp(calendar.timegm(dt),timezone.utc)
                 if data<limite: continue
                 link=urlunsplit(("https",u.hostname,u.path,u.query,""))
-                itens[link]={"titulo":titulo,"url":link,"fonte":fonte,"data":data.isoformat()}
+                itens[link]={"titulo":titulo,"url":link,"fonte":fonte,"data":data.isoformat(),"resumo":resumo[:2000]}
                 aceitas+=1
+            selecionadas+=aceitas
             print(f"{fonte}: {len(feed.entries)} entradas recebidas, {aceitas} relevantes")
-        except Exception as erro: print(f"{fonte}: {erro}")
+        except Exception as erro:
+            falhas+=1
+            print(f"::warning::{fonte}: {erro}")
+    print(f"Diagnostico: {sucesso}/{len(FONTES)} fontes validas; {falhas} falhas; {recebidas} entradas; {selecionadas} selecionadas")
     if not sucesso: raise SystemExit("Nenhuma fonte respondeu com RSS válido; arquivo preservado.")
-    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"])),key=lambda n:n["data"],reverse=True)[:100]
+    noticias=sorted((n for n in itens.values() if n["data"]>=limite.isoformat() and relevante(n["titulo"]+" "+n.get("resumo",""))),key=lambda n:n["data"],reverse=True)[:100]
     ARQUIVO.write_text(json.dumps({"noticias":noticias},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__": main()
