@@ -1,6 +1,15 @@
 {
   "noticias": [
     {
+      "id": "5f160bff-1b87-40d0-9312-8ac167f5d420",
+      "titulo": "Brindes de Natal!",
+      "categoria": "Institucional",
+      "conteudo": "Associados, Venha retirar seu brinde de Natal até dia 18 de dezembro!!!",
+      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/9fbebe3b59cead72671c02043d8760d049584b56dc575c497c18a53e767080c5.webp",
+      "documentos": [],
+      "data": "2026-12-10T15:03:36.117Z"
+    },
+    {
       "id": "ed2d64ee-e704-41a9-b707-748b3a68750d",
       "titulo": "Convênios",
       "categoria": "Notícias",
