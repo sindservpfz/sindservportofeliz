@@ -4,12 +4,16 @@
       "id": "010ad709-ae0d-452d-9b0e-ea674ca25962",
       "titulo": "Nova Carteirinha do Sindicato!!",
       "categoria": "Institucional",
-      "conteudo": "Nova carterinha do Sindicato, Solicite ja a sua!!!",
+      "conteudo": "Nova carterinha do Sindicato, Solicite ja a sua pelo whatisap!!!",
       "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/ece22b8f3008095f9a759fa2f58b08974cdc886e1367e754b9179a59ff217f91.png",
       "documentos": [
         {
           "nome": "Carteirinha urias.pdf",
           "url": "https://www.sindservportofeliz.com.br/documentos/admin/9f17c37ab2571f7b56088b438d7e20ba51af5486e3c23999ad975f6890955ff2.pdf"
+        },
+        {
+          "nome": "baner_40x60 grafica.pdf",
+          "url": "https://www.sindservportofeliz.com.br/documentos/admin/62d7b9d45e4f8ac095fc4cd56e43b3879c639bdb5d6c11dcf6e9d0b4f271ab9f.pdf"
         }
       ],
       "data": "2026-12-10T15:33:20.681Z"
