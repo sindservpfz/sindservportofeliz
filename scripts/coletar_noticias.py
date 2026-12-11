@@ -7,6 +7,10 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
+ ("SINDSPAM — São Carlos", "https://sindspam.com.br/feed/", ("sindspam.com.br","www.sindspam.com.br")),
+ ("SINDSERV — São José dos Campos", "https://www.sindserv.org.br/feed/", ("sindserv.org.br","www.sindserv.org.br")),
+ ("SINDSERV — Santo André", "https://sindservsantoandre.org/feed/", ("sindservsantoandre.org","www.sindservsantoandre.org")),
+
  ("SINTRAPP — Presidente Prudente", "https://sintrapp.com.br/feed/", ("sintrapp.com.br","www.sintrapp.com.br")),
  ("SINDEMA — Diadema", "https://www.sindema.org.br/feed/", ("sindema.org.br","www.sindema.org.br")),
  ("SINDSERV — São Bernardo do Campo", "https://sindservsbc.org.br/feed/", ("sindservsbc.org.br","www.sindservsbc.org.br")),
