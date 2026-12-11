@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "titulo": "Concurso de Limeira reúne 24,3 mil inscrições para provas neste domingo; Educação e administração lideram procura",
+      "url": "https://www.fetamsaopaulo.com.br/post/concurso-de-limeira-reune-24-3-mil-inscricoes",
+      "fonte": "FETAM-SP",
+      "data": "2026-12-11T16:04:14+00:00",
+      "resumo": "Nova etapa do concurso municipal acontece em 13 de dezembro, em Limeira e Americana, com oportunidades em diferentes áreas do serviço público. Número de candidaturas evidencia grande procura por cargos administrativos e educacionais, enquanto algumas funções especializadas registram baixa participação. A Prefeitura de Limeira realiza neste domingo, 13 de dezembro de 2026, uma nova etapa das provas objetivas do Concurso Público nº 01/2026, com 24.344 inscrições registradas para diferentes..."
+    },
+    {
       "titulo": "Mongaguá realiza prova para 90 vagas temporárias na Educação neste sábado e mantém desafio de ampliar quadro efetivo",
       "url": "https://www.fetamsaopaulo.com.br/post/mongagua-realiza-prova-para-90-vagas-na-educacao",
       "fonte": "FETAM-SP",
@@ -689,13 +696,6 @@
       "fonte": "Câmara Municipal de Porto Feliz",
       "data": "2026-11-19T16:47:09+00:00",
       "resumo": "Vereadores aprovam reestruturação do Portoprev e contas de 2024 da Prefeitura; todas as matérias da noite foram aprovadas por unanimidade"
-    },
-    {
-      "titulo": "SP Águas abre concurso com 190 vagas e salários de até R$ 12 mil; prazo para pedir isenção termina nesta quinta-feira (19)",
-      "url": "https://www.fetamsaopaulo.com.br/post/sp-aguas-abre-concurso-com-190-vagas-e-salarios-de-at%C3%A9-r-12-mil",
-      "fonte": "FETAM-SP",
-      "data": "2026-11-19T16:26:10+00:00",
-      "resumo": "Primeiro concurso público da agência estadual oferece empregos permanentes para profissionais com formação superior em qualquer área. Inscrições seguem até 17 de dezembro, com oportunidades em regulação, fiscalização e gestão dos recursos hídricos de São Paulo. A Agência de Águas do Estado de São Paulo (SP Águas) está com inscrições abertas para seu primeiro concurso público, que oferece 190 vagas para empregos permanentes de nível superior, além de formação de cadastro de reserva. O Edital..."
     }
   ]
 }
