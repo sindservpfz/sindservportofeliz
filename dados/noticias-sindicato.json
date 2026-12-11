@@ -1,20 +1,6 @@
 {
   "noticias": [
     {
-      "id": "4c1268f5-c59d-4134-ae4a-fd5589538fc1",
-      "titulo": "este de edição V13. modificado",
-      "categoria": "Institucional",
-      "conteudo": "continua o este de edição V13. modificado",
-      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/b58bb550dbd31c7e220e74972e2f59178d33a9685ff7e8720b63c05bb28a664b.jpg",
-      "documentos": [
-        {
-          "nome": "Constal_saude_contrato assinatura (1).pdf",
-          "url": "https://www.sindservportofeliz.com.br/documentos/admin/42cfaf313d09140229348e9a0eeb0d0921d4192ba7258015a6a89c700893ae76.pdf"
-        }
-      ],
-      "data": "2026-12-11T11:58:23.262Z"
-    },
-    {
       "id": "5f160bff-1b87-40d0-9312-8ac167f5d420",
       "titulo": "Brindes de Natal!",
       "categoria": "Institucional",
