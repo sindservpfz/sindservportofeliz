@@ -1,6 +1,15 @@
 {
   "noticias": [
     {
+      "id": "c9eda994-1771-4d61-a8cd-17d5d627080e",
+      "titulo": "Venha retirar seu brinde!!!",
+      "categoria": "Institucional",
+      "conteudo": "Venha retirar seu brinde!!! Ainda da tempo, estaremos entregando ate o dia 18 de dezembro!!!",
+      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/8666658d893daa4ae2fa8d6c992237c4d2ee7dc1033b8141b7fa82ec1e5836af.png",
+      "documentos": [],
+      "data": "2026-12-11T12:33:56.947Z"
+    },
+    {
       "id": "5f160bff-1b87-40d0-9312-8ac167f5d420",
       "titulo": "Brindes de Natal!",
       "categoria": "Institucional",
