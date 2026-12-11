@@ -7,6 +7,11 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
+ ("FETAM Ceará", "https://fetamce.org.br/feed/", ("fetamce.org.br","www.fetamce.org.br")),
+ ("FETRAM Santa Catarina", "https://fetram-sc.org.br/feed/", ("fetram-sc.org.br","www.fetram-sc.org.br")),
+ ("FETRAMESC", "https://fetramesc.com.br/feed/", ("fetramesc.com.br","www.fetramesc.com.br")),
+ ("FESSPMEMT — Mato Grosso", "https://fesspmemt.com.br/feed/", ("fesspmemt.com.br","www.fesspmemt.com.br")),
+
  ("SISEMP — Palmas", "https://www.sisemp.org.br/feed/", ("sisemp.org.br","www.sisemp.org.br")),
 
  ("SINDSPREF — Maceió", "https://sindspref.com.br/feed/", ("sindspref.com.br","www.sindspref.com.br")),
