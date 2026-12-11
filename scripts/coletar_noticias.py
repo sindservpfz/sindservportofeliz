@@ -7,6 +7,8 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
+ ("STSPMB — Servidores de Boituva", "https://stspmb.org/feed/", ("stspmb.org","www.stspmb.org")),
+
  ("SISMI — Servidores de Itu", "https://sismi.com.br/feed/", ("sismi.com.br","www.sismi.com.br")),
  ("DIAP", "https://diap.org.br/index.php/noticias/noticias?format=feed&type=rss", ("diap.org.br","www.diap.org.br")),
 
