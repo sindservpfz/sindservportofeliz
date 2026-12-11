@@ -7,6 +7,9 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
+ ("FESSPMESP", "https://fesspsp.com.br/feed/", ("fesspsp.com.br","www.fesspsp.com.br")),
+ ("Sindicato dos Servidores de Sorocaba", "https://sspms.com.br/site2025/feed/", ("sspms.com.br","www.sspms.com.br")),
+
  ("Senado Federal", "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS", ("www12.senado.leg.br","www.senado.leg.br")),
  ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/ADMINISTRACAO-PUBLICA", ("www.camara.leg.br","www2.camara.leg.br")),
  ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/dinamico/TRABALHO-E-PREVIDENCIA", ("www.camara.leg.br","www2.camara.leg.br")),
