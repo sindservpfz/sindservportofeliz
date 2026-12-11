@@ -7,6 +7,9 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timezone, timedelta
 
 FONTES = [
+ ("Blog do Servidor — Correio Braziliense", "https://blogs.correiobraziliense.com.br/servidor/feed/", ("blogs.correiobraziliense.com.br",)),
+ ("CNTE", "https://cnte.org.br/feed/", ("cnte.org.br","www.cnte.org.br","cnte.cut.org.br")),
+
  ("STSPMB — Servidores de Boituva", "https://stspmb.org/feed/", ("stspmb.org","www.stspmb.org")),
 
  ("SISMI — Servidores de Itu", "https://sismi.com.br/feed/", ("sismi.com.br","www.sismi.com.br")),
