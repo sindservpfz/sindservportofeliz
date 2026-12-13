@@ -1,9 +1,9 @@
 {
-  "atualizado_ate": "2026-12-11",
+  "atualizado_ate": "2026-12-12",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 1024,
+      "visualizacoes": 1028,
       "visitantes_ativos": 11,
       "aberturas_convenios": 27,
       "acessos_servicos": 57,
@@ -28,7 +28,7 @@
       },
       "cliques_portal": {
         "ig_next": 94,
-        "outro_botao": 72,
+        "outro_botao": 73,
         "next_photo": 22,
         "navegacao_interna": 19,
         "sindserv_em_acao": 15,
