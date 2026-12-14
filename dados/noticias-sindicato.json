@@ -1,6 +1,15 @@
 {
   "noticias": [
     {
+      "id": "6c0ca151-67af-4848-9eab-5d104354bdcc",
+      "titulo": "NOSSO SITE!!!",
+      "categoria": "Institucional",
+      "conteudo": "Conheça nosso no Site!\nVarias  ferramentas para te auxiliar no dia a dia !",
+      "imagem": "https://www.sindservportofeliz.com.br/imagens/admin/aab63a5469dcb3f7bfdbdbd24744d25f1b853e77b088a4da79ed9c005fdc7856.webp",
+      "documentos": [],
+      "data": "2026-12-14T11:45:50.220Z"
+    },
+    {
       "id": "c9eda994-1771-4d61-a8cd-17d5d627080e",
       "titulo": "Venha retirar seu brinde!!!",
       "categoria": "Institucional",
