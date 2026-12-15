@@ -71,8 +71,8 @@
   "registros_reais": [
     {
       "mes": "2026-12",
-      "presencial": 20,
-      "whatsapp": 26,
+      "presencial": 24,
+      "whatsapp": 34,
       "juridico": 3
     }
   ],
@@ -99,6 +99,11 @@
     },
     "2026-12-14": {
       "presencial": 8,
+      "whatsapp": 8,
+      "juridico": 0
+    },
+    "2026-12-15": {
+      "presencial": 4,
       "whatsapp": 8,
       "juridico": 0
     }
