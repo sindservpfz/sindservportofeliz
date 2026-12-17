@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "titulo": "Senado aprova reajuste para servidores da Câmara; texto vai à sanção",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao",
+      "fonte": "Senado Federal",
+      "data": "2026-12-17T03:09:24+00:00",
+      "resumo": "Os servidores da Câmara dos Deputados poderão ter reajuste nas tabelas de remuneração, dividido em quatro parcelas de 5%. O Senado aprovou projeto de que atualiza a estrutura salarial dos funcionários da Casa e cria nova tabela de remuneração para os ocupantes de cargos de natureza especial.  \nO PL 6.339/2026 altera a Lei 15.349, de 2026, que trata da modernização da Carreira Legislativa da Câmara dos Deputados. O reajuste será aplicado de forma escalonada, em quatro parcelas de 5%, conforme o cronograma previsto no texto aprovado.\nO projeto também reorganiza a remuneração dos cargos de natureza especial (CNE), ocupados por profissionais que exercem atividades de assessoramento e apoio à Câmara. A nova estrutura estabelece tabelas específicas para esses cargos e modifica a organização remuneratória da Casa.\nA proposta foi aprovada pela Câmara dos Deputados em turno único e encaminhada ao Senado. Com a aprovação dos senadores, o texto segue para sanção presidencial.\nO senador Izalci Lucas (PL-DF) foi o relator de Plenário. Em seu parecer, ele destacou que o projeto \"contribui para a recuperação das perdas inflacionárias, a valorização e a retenção dos profissionais qualificados\"."
+    },
+    {
+      "titulo": "Reajuste dos servidores da Defensoria Pública da União avança à sanção",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reajuste-dos-servidores-da-defensoria-publica-da-uniao-avanca-a-sancao",
+      "fonte": "Senado Federal",
+      "data": "2026-12-17T03:03:26+00:00",
+      "resumo": "Os servidores da Defensoria Pública da União (DPU) poderão ter reajuste salarial em três parcelas, a partir de setembro de 2027, e novas regras de carreira. O Senado aprovou na noite desta quarta-feira (16) o Projeto de Lei (PL) 6.275/2026, que segue para sanção.\nRelatada no Plenário pelo senador Izalci Lucas (PL-DF), a proposta foi enviada ao Congresso Nacional pela própria DPU e já havia sido aprovada na Câmara dos Deputados.\nO projeto estabelece novas tabelas de remuneração para cargos de nível médio, de nível superior e em comissão. A recomposição será aplicada em setembro de 2027, julho de 2028 e julho de 2029. O texto reajusta a gratificação de desempenho e cria 91 cargos em comissão no quadro permanente de pessoal da DPU.\nA defensora pública-geral federal, Tarcijany Linhares Aguiar Machado, acompanhou a votação no Plenário."
+    },
+    {
       "titulo": "Sintrapp convoca assembleia com servidores (as) de Prudente após posicionamento da administração acerca de cortes no vale-alimentação (18.12.26)",
       "url": "https://sintrapp.com.br/prudente/sintrapp-convoca-assembleia-com-servidores-as-de-prudente-apos-posicionamento-da-administracao-acerca-de-cortes-no-vale-alimentacao-18-12-26/",
       "fonte": "SINTRAPP — Presidente Prudente",
@@ -685,20 +699,6 @@
       "fonte": "FESMIG — Minas Gerais",
       "data": "2026-12-09T09:00:00+00:00",
       "resumo": "Encontro reuniu filiados, diretoria e representantes da FESMIG. Prestação de contas foi aprovada por unanimidade O Sindicato dos Servidores Municipais de Rio Vermelho realizou uma assembleia para tratar da prestação de contas e de alterações estatutárias, seguida de palestra e confraternização para servidores filiados e convidados. A programação aconteceu no salão de eventos do Pesque e Pague e contou com a presença do presidente da Federação dos Servidores Públicos Municipais do Estado de Minas Gerais (FESMIG), Hely Aires, e do diretor da Federação, Paulo Soares. Na abertura, a presidente do Sindicato, Juliana Ribeiro Leal, agradeceu a presença dos participantes e [&#8230;]"
-    },
-    {
-      "titulo": "CSPB manifesta apoio à Fenajufe e defende derrubada dos vetos que retiraram reajustes de servidores do Judiciário e do MPU",
-      "url": "https://cspb.org.br/fullnews.php?id=29623",
-      "fonte": "CSPB",
-      "data": "2026-12-09T08:48:57+00:00",
-      "resumo": "    Confederação reforça mobilização junto ao Congresso Nacional pela recomposição remuneratória integral das categorias, com a recuperação das parcelas de 8% previstas para julho de 2027 e julho de 2028 "
-    },
-    {
-      "titulo": "CSPB lidera proposta aprovada no CNRPPS para compensar impactos da limitação de recursos aos regimes próprios de previdência",
-      "url": "https://cspb.org.br/fullnews.php?id=29622",
-      "fonte": "CSPB",
-      "data": "2026-12-09T08:43:52+00:00",
-      "resumo": "    Iniciativa dos conselheiros Alderi Zanatta e Michel Vaz Morrison propõe que os RPPS sejam dispensados de repassar compensações previdenciárias ao INSS enquanto persistir a restrição dos valores que têm a receber do Regime Geral "
     }
   ]
 }
