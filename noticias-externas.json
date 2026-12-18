@@ -1,6 +1,34 @@
 {
   "noticias": [
     {
+      "titulo": "Vídeo: Reajustes de servidores e primeiro emprego marcam sessão do Congresso",
+      "url": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
+      "fonte": "Senado Federal",
+      "data": "2026-12-18T12:06:18+00:00",
+      "resumo": "Nesta quinta (17), o Congresso Nacional derrubou onze vetos integrais e seis parciais, entre eles os que tratam de reajuste de servidores do Judiciário federal, do Ministério Público da União, do Tribunal de Contas da União e do Senado. Foi também derrubado o veto à Lei do Primeiro Emprego, que prevê incentivos para a contratação de jovens de 18 a 29 anos sem experiência formal em troca da redução de encargos trabalhistas. Durante a sessão, os congressistas aprovaram a liberação de créditos para para quatro ministérios, para o poder Judiciário e para investimentos da União. Aprovaram ainda a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética e defenderam a continuidade dos trabalhos da Comissão Mista Permanente de Combate à Violência contra a Mulher. Confira mais detalhes na reportagem."
+    },
+    {
+      "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+      "fonte": "Agência Brasil",
+      "data": "2026-12-18T10:02:00+00:00",
+      "resumo": "   \n                     \n\t\t\t\t   Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação.    \n\n Pela legislação, a segunda parcela do décimo terceiro deve ser depositada até 20 de dezembro, com todos os descontos de contribuição previdenciária e de Imposto de Renda. Neste ano, porém, o prazo final cai no domingo. Por isso, o pagamento deve ser antecipado para esta sexta, último dia útil anterior. \n\n  Notícias relacionadas:    Veja quem tem direito ao décimo terceiro salário.    Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro.    INSS começa a pagar décimo terceiro salário nesta terça-feira (24).    Segundo o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o  salário extra injetará R$ 399,1 bilhões  na economia neste ano . Em média, cada trabalhador deverá receber R$ 3.720, somadas as duas parcelas. \n\n O décimo terceiro é pago em duas parcelas. Paga até 30 de novembro de cada ano, a primeira corresponde a 50% do valor total estimado do benefício, sem nenhum abatimento. Todos os descontos tributários e previdenciários só incidem na segunda parcela. \n\n  &gt;&gt; Siga o canal da Agência Brasil no WhatsApp  \n\n Como funciona \n\n  O décimo terceiro salário é um direito garantido pela legislação trabalhista e corresponde a uma remuneração adicional no fim do ano.  \n\n A primeira parcela pode ser paga entre fevereiro e novembro. A empresa também pode realizar o pagamento integral do benefício até 30 de novembro. \n\n Quem solicitar o adiantamento junto com as férias pode receber a primeira parcela nesse período, desde que tenha feito o pedido ao empregador em janeiro do mesmo ano. \n\n Quem tem direito \n\n O benefício é assegurado a trabalhadores e segurados que atendam às regras legais. Entre eles estão: \n\n •"
+    },
+    {
+      "titulo": "João Domingos recebe Prêmio ‘Justiça em Foco 2026’ e dedica reconhecimento à luta coletiva dos servidores públicos",
+      "url": "https://cspb.org.br/fullnews.php?id=29657",
+      "fonte": "CSPB",
+      "data": "2026-12-18T09:24:49+00:00",
+      "resumo": "    Homenageado na categoria Representação Sindical e Serviço Público, presidente da CSPB destaca trajetória de organização sindical, celebra avanço histórico pelo direito à negociação coletiva e defende novo Marco Regulatório das Relações de Trabalho no Setor Público (MRSP) "
+    },
+    {
+      "titulo": "ALMG aprova teto de gastos no âmbito do Propag e acende alerta sobre direitos dos servidores em Minas",
+      "url": "https://fesmig.org.br/almg-aprova-teto-de-gastos-no-ambito-do-propag-e-acende-alerta-sobre-direitos-dos-servidores-em-minas/",
+      "fonte": "FESMIG — Minas Gerais",
+      "data": "2026-12-18T07:00:00+00:00",
+      "resumo": "Foto: Willian Dias Aprovado em 2º turno e com redação final validada em 9 de dezembro de 2026, o PLC 71/2025 amarra o crescimento das despesas primárias estaduais à inflação e a gatilhos de receita, alcançando Poderes, órgãos autônomos e o MPMG A Assembleia Legislativa de Minas Gerais (ALMG) concluiu, no dia 9 de dezembro de 2026, a tramitação legislativa do Projeto de Lei Complementar (PLC) 71/2025, de autoria do governo estadual, aprovando a matéria em segundo turno e validando sua redação final para envio à sanção do governador. Uma semana antes, em 2 de dezembro, o Plenário já havia [&#8230;]"
+    },
+    {
       "titulo": "LDO é aprovada com meta de superávit de R$ 73,2 bilhões",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
       "fonte": "Senado Federal",
@@ -671,34 +699,6 @@
       "fonte": "Senado Federal",
       "data": "2026-12-11T21:28:44+00:00",
       "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) aEmenda Constitucional 143, que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao produto interno bruto (PIB).\nDurante a sessão solene de promulgação, o relator da PEC na Câmara, deputado Mauro Benevides Filho (União-CE), leu o autógrafo da emenda e destacou a importância das medidas para a sustentabilidade da dívida pública. Segundo ele, o impacto fiscal da emenda poderá chegar a R$ 1 trilhão em dez anos.\nA sessão foi presidida por Davi Alcolumbre, presidente do Senado e do Congresso. Na Mesa, estava acompanhado por Hugo Motta, presidente da Câmara dos Deputados; e pelos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti. \nA emenda é resultado da PEC 26/2026, de autoria do senador Jaques Wagner (PT-BA), líder do governo no Senado. Relatada pelo senador Camilo Santana (PT-CE), a proposta foi aprovada pelos senadores na quinta-feira (10) e teve a votação concluída na Câmara dos Deputados nesta sexta-feira (11).\nCom a emenda, o financiamento de campanhas por empresas, proibido desde 2015 por decisão do Supremo Tribunal Federal (STF), volta a ser permitido. As condições para as doações deverão ser estabelecidas em lei. O texto do Senado condicionava as doações empresariais ao acionamento do mecanismo de contenção de despesas e limitava o total das contribuições a 30% dos recursos do Fundo Eleitoral de 2026, corrigidos pela inflação. As duas restrições foram retiradas pela Câmara.\nO texto também estabelece novas regras para o pagamento de precatórios e prevê a tributação de grandes empresas de serviços digitais, as chamadas big techs.\nOs deputados suprimiram três trechos do texto aprovado pelo Senado: a limitação dos repasses da União aos fundos de participação dos estados (FPE) e dos municípios (FPM) e da complementação da União ao Fundeb; as restrições ao financiamento empresarial de campanhas eleitorais; e uma das regra"
-    },
-    {
-      "titulo": "Sindsaúde/GO denuncia novo ataque de Mabel aos direitos dos servidores com redução do teto das RPVs",
-      "url": "https://sindsaude.com.br/sindsaude-go-denuncia-novo-ataque-de-mabel-aos-direitos-dos-servidores-com-reducao-do-teto-das-rpvs/?utm_source=rss&utm_medium=rss&utm_campaign=sindsaude-go-denuncia-novo-ataque-de-mabel-aos-direitos-dos-servidores-com-reducao-do-teto-das-rpvs",
-      "fonte": "Sindsaúde Goiás",
-      "data": "2026-12-11T17:46:47+00:00",
-      "resumo": "O prefeito de Goiânia, Sandro Mabel, volta a atacar os direitos dos servidores municipais. No último dia 9 de dezembro, o chefe do Executivo encaminhou à Câmara Municipal o Projeto de Lei nº 766/2026, que pretende reduzir de 30 para 10 salários mínimos o teto para pagamento de dívidas do município por meio das Requisições [&#8230;]"
-    },
-    {
-      "titulo": "5ª Live Premiada do SINSERI contempla 35 associados. Confira os ganhadores e seus prêmios",
-      "url": "https://sinseri.com.br/5a-live-premiada-do-sinseri-contempla-35-associados-confira-os-ganhadores-e-seus-premios/",
-      "fonte": "SINSERI — Itaquaquecetuba",
-      "data": "2026-12-11T16:14:57+00:00",
-      "resumo": " A 5ª Live Premiada do SINSERI (Sindicato dos Servidores Públicos Municipais de Itaquaquecetuba) reuniu confraternização, \n O post  5ª Live Premiada do SINSERI contempla 35 associados. Confira os ganhadores e seus prêmios  apareceu primeiro em  Servidores de Itaquaquecetuba . "
-    },
-    {
-      "titulo": "Concurso de Limeira reúne 24,3 mil inscrições para provas neste domingo; Educação e administração lideram procura",
-      "url": "https://www.fetamsaopaulo.com.br/post/concurso-de-limeira-reune-24-3-mil-inscricoes",
-      "fonte": "FETAM-SP",
-      "data": "2026-12-11T16:04:14+00:00",
-      "resumo": "Nova etapa do concurso municipal acontece em 13 de dezembro, em Limeira e Americana, com oportunidades em diferentes áreas do serviço público. Número de candidaturas evidencia grande procura por cargos administrativos e educacionais, enquanto algumas funções especializadas registram baixa participação. A Prefeitura de Limeira realiza neste domingo, 13 de dezembro de 2026, uma nova etapa das provas objetivas do Concurso Público nº 01/2026, com 24.344 inscrições registradas para diferentes..."
-    },
-    {
-      "titulo": "Mongaguá realiza prova para 90 vagas temporárias na Educação neste sábado e mantém desafio de ampliar quadro efetivo",
-      "url": "https://www.fetamsaopaulo.com.br/post/mongagua-realiza-prova-para-90-vagas-na-educacao",
-      "fonte": "FETAM-SP",
-      "data": "2026-12-11T15:50:48+00:00",
-      "resumo": "Seleção acontece em 12 de dezembro, em cinco escolas municipais, para funções de apoio escolar e atendimento educacional. Prefeitura reconhece necessidade urgente de profissionais e anuncia intenção de realizar concurso público definitivo para atender à rede de ensino. A Prefeitura de Mongaguá realiza neste sábado, 12 de dezembro de 2026, a prova objetiva do Processo Seletivo Simplificado nº 003/2026, que oferece 90 vagas temporárias na Secretaria Municipal de Educação. O exame será aplicado..."
     }
   ]
 }
