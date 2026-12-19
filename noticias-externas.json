@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+      "fonte": "Agência Brasil",
+      "data": "2026-12-19T17:51:00+00:00",
+      "resumo": "   \n                     \n\t\t\t\t  A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas.   \n\n  O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito.  \n\n  Notícias relacionadas:    Moraes revoga prisão de ex-chefe da Polícia Civil do Rio.    Dosimetria já reduziu penas de 107 condenados por atos golpistas.    STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos.   Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral. \n\n No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dados divulgados estavam conversas privadas entre funcionários dos gabinetes de Moraes no STF e no TSE. \n\n Na época, o caso gerou questionamentos sobre a legalidade de decisões tomadas por Moraes em inquéritos que apuravam ataques de uma milícia digital contra o STF. O gabinete do ministro negou qualquer irregularidade, e ele recebeu o apoio dos demais integrantes da Corte. \n\n Após ser identificado como fonte das reportagens, Tagliaferro foi para a Itália, país do qual é cidadão. Desde a apresentação da denúncia pela PGR, o governo brasileiro solicita a extradição do acusado. Até o momento, porém, a Justiça italiana não autorizou o procedimento. \n\n  No voto pela condenação do ex-assessor, Moraes destacou que, mesmo fora do país, Tagliaferro voltou a ameaçar divulgar outras informações sigilosas sobre a atuação de magistrados, o que re"
+    },
+    {
       "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
       "fonte": "Agência Brasil",
@@ -692,13 +699,6 @@
       "fonte": "CSPB",
       "data": "2026-12-14T08:46:33+00:00",
       "resumo": "    A Fupesp e os sindicatos filiados da região cobram celeridade das prefeituras e câmaras municipais para aprovar leis de cotas de 30% com bancas de heteroidentificação rigorosas. Sem representatividade no serviço público, não há justiça social nem democracia plena "
-    },
-    {
-      "titulo": "MT: Fessp/MT questiona impactos da reforma administrativa e cobra respeito aos direitos dos servidores",
-      "url": "https://cspb.org.br/fullnews.php?id=29634",
-      "fonte": "CSPB",
-      "data": "2026-12-14T08:36:26+00:00",
-      "resumo": "    Um dos principais pontos de preocupação apresentados pela presidente da Fessp/MT é a chamada âncora fiscal prevista na proposta do governo. Na avaliação de Carmen Machado, a adoção de mecanismos permanentes de contenção de despesas pode produzir consequências diretas na vida funcional dos servidores "
     }
   ]
 }
