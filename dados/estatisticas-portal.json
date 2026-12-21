@@ -1,11 +1,11 @@
 {
-  "atualizado_ate": "2026-12-19",
+  "atualizado_ate": "2026-12-20",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 1298,
+      "visualizacoes": 1300,
       "visitantes_ativos": 37,
-      "aberturas_convenios": 56,
+      "aberturas_convenios": 57,
       "acessos_servicos": 117,
       "beneficios": {
         "volus-elo": 5,
@@ -13,7 +13,7 @@
         "famo": 1,
         "constal-saude": 11,
         "constal-habitacao": 8,
-        "banco-alfa": 5,
+        "banco-alfa": 6,
         "juridico": 3,
         "salao-servidor": 6
       },
