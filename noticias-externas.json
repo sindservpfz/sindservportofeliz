@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "titulo": "Senado aprova PL 1.893/2026 e negociação coletiva no serviço público volta à Câmara",
+      "url": "https://www.feserpms.org.br/senado-aprova-pl-1-893-2026-e-negociacao-coletiva-no-servico-publico-volta-a-camara/",
+      "fonte": "FESERP-MS",
+      "data": "2026-12-24T20:01:00+00:00",
+      "resumo": "Regulamentação aguardada desde 2010 garante ao menos uma rodada anual de negociação e reconhece as centrais sindicais. Aprovação é fruto de anos de mobilização do movimento sindical. O Senado Federal aprovou, na segunda-feira (21), o Projeto de Lei (PL) nº 1.893/2026, que regulamenta a negociação coletiva e a representação sindical no serviço público. Como os [&#8230;]"
+    },
+    {
       "titulo": "Governo publica decreto que regulamenta salário-paternidade",
       "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
       "fonte": "Agência Brasil",
@@ -692,13 +699,6 @@
       "fonte": "FETAM-SP",
       "data": "2026-12-16T20:20:33+00:00",
       "resumo": "Categoria cobra da administração municipal a manutenção integral do benefício durante férias, licenças-maternidade, afastamentos por motivo de saúde e demais períodos previstos na legislação. As servidoras e os servidores públicos municipais de Presidente Prudente aprovaram estado de greve por tempo indeterminado, em assembleia realizada na quinta-feira (10), diante da possibilidade de redução do vale-alimentação a partir de janeiro de 2027. A mobilização, conduzida pelo Sindicato dos..."
-    },
-    {
-      "titulo": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
-      "url": "https://www.camara.leg.br/noticias/1330486-governo-pede-mudancas-no-orcamento-de-2027-apos-aprovacao-de-medidas-de-ajuste-fiscal",
-      "fonte": "Agência Câmara",
-      "data": "2026-12-16T20:13:00+00:00",
-      "resumo": "Uma das propostas destina R$ 1,8 bilhão à gestão e à fiscalização de benefícios previdenciários e assistenciais"
     }
   ]
 }
