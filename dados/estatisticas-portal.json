@@ -1,17 +1,17 @@
 {
-  "atualizado_ate": "2026-12-22",
+  "atualizado_ate": "2026-12-23",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 1326,
+      "visualizacoes": 1335,
       "visitantes_ativos": 39,
-      "aberturas_convenios": 61,
-      "acessos_servicos": 128,
+      "aberturas_convenios": 63,
+      "acessos_servicos": 129,
       "beneficios": {
         "volus-elo": 6,
-        "totalpass": 9,
+        "totalpass": 10,
         "famo": 1,
-        "constal-saude": 11,
+        "constal-saude": 12,
         "constal-habitacao": 8,
         "banco-alfa": 7,
         "juridico": 3,
@@ -24,7 +24,7 @@
         "holerite_prefeitura": 29,
         "holerite_portoprev": 12,
         "holerite_saae": 5,
-        "convenios": 45
+        "convenios": 46
       },
       "cliques_portal": {
         "ig_next": 170,
@@ -38,12 +38,12 @@
         "inicio": 18,
         "instagram": 15,
         "holerite_portoprev": 12,
+        "link_externo": 9,
+        "convenios": 8,
         "totalpass": 8,
         "constal_habitacao": 7,
         "constal_saude": 7,
-        "convenios": 7,
         "diario_oficial": 7,
-        "link_externo": 7,
         "filiacao": 6,
         "leis_municipais": 6,
         "prev_photo": 6,
@@ -57,10 +57,12 @@
         "back": 4,
         "banco_alfa": 3,
         "card_salao_servidor": 2,
+        "card_totalpass": 2,
         "contato": 2,
         "juridico": 2,
         "portoprev": 2,
         "prefeitura": 2,
+        "saae": 2,
         "telefone": 2,
         "whatsapp": 2,
         "whatsapp_parceiro": 2,
@@ -68,10 +70,8 @@
         "card_banco_alfa": 1,
         "card_constal_habitacao": 1,
         "card_juridico": 1,
-        "card_totalpass": 1,
         "famo": 1,
         "noticias": 1,
-        "saae": 1,
         "sobre": 1
       }
     }
