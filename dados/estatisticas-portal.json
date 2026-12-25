@@ -1,11 +1,11 @@
 {
-  "atualizado_ate": "2026-12-23",
+  "atualizado_ate": "2026-12-24",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 1335,
+      "visualizacoes": 1354,
       "visitantes_ativos": 39,
-      "aberturas_convenios": 63,
+      "aberturas_convenios": 65,
       "acessos_servicos": 129,
       "beneficios": {
         "volus-elo": 6,
@@ -13,7 +13,7 @@
         "famo": 1,
         "constal-saude": 12,
         "constal-habitacao": 8,
-        "banco-alfa": 7,
+        "banco-alfa": 9,
         "juridico": 3,
         "salao-servidor": 7
       },
@@ -30,11 +30,11 @@
         "ig_next": 170,
         "outro_botao": 82,
         "ig_prev": 37,
+        "next_photo": 34,
         "area_associado": 29,
         "holerite_prefeitura": 29,
         "navegacao_interna": 28,
-        "next_photo": 27,
-        "sindserv_em_acao": 25,
+        "sindserv_em_acao": 27,
         "inicio": 18,
         "instagram": 15,
         "holerite_portoprev": 12,
