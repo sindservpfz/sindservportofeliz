@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "titulo": "Salário mínimo será de R$ 1.743 em 2027",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+      "fonte": "Senado Federal",
+      "data": "2026-12-28T16:52:31+00:00",
+      "resumo": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00. O decreto com o novo valor foi publicado em edição extra do Diário oficial da União, na quarta-feira (23).\nO valor corresponde a 7,53% de aumento em relação ao salário mínimo atual, de R$ 1.621,00. Além de beneficiar trabalhadores com carteira assinada, o aumento alcança aposentadorias, pensões e auxílios do INSS.\nAs projeções para 2026 mostram uma inflação em torno de 5%."
+    },
+    {
+      "titulo": "Áudio: Votação de recursos da segurança pública para guardas municipais fica para 2027",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/votacao-de-recursos-da-seguranca-publica-para-guardas-municipais-fica-para-2027",
+      "fonte": "Senado Federal",
+      "data": "2026-12-28T16:29:49+00:00",
+      "resumo": "A Comissão de Segurança Pública (CSP) adiou a votação de dois projetos de lei que buscam destinar parte dos recursos do Fundo Nacional de Segurança Pública para a criação ou reestruturação de guardas municipais (PL 2.380/2025 e PL 2.413/2025). O texto que engloba as propostas deve ser votado em 2027 e determina que a verba será voltada ao policiamento comunitário, à mediação de conflitos, à justiça restaurativa e à cultura da paz."
+    },
+    {
+      "titulo": "Áudio: Congresso tem ensaio geral para posse presidencial",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-tem-ensaio-geral-para-posse-presidencial",
+      "fonte": "Senado Federal",
+      "data": "2026-12-28T16:25:53+00:00",
+      "resumo": "O ensaio geral para a posse do presidente e do vice-presidente da República foi realizado no domingo (27), no Congresso Nacional. Servidores do Senado Federal e da Câmara dos Deputados interpretaram as autoridades que vão participar da cerimônia e simularam todas as etapas do evento, desde a chegada do presidente eleito ao Palácio do Congresso. O ensaio contou também com a participação de profissionais do Palácio do Planalto, do Itamaraty e das Forças Armadas."
+    },
+    {
+      "titulo": "Ingresso na PM e nos bombeiros terá limite de idade único no país",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/ingresso-na-pm-e-nos-bombeiros-tera-limite-de-idade-unico-no-pais",
+      "fonte": "Senado Federal",
+      "data": "2026-12-28T16:24:07+00:00",
+      "resumo": "A idade máxima para concorrer a uma vaga nas polícias militares e nos corpos de bombeiros militares dos estados e do Distrito Federal será de 35 anos. No caso dos oficiais médicos, de saúde ou de outras especialidades, o limite será 40 anos. As diretrizes foram estabelecidas na Lei 15.598, de 2026, promulgada e publicada em edição extra do Diário Oficial da União (DOU) de quarta-feira (23). \nA norma alterou a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares. Antes, os estados definiam os limites de idade para ingresso nessas corporações, geralmente entre 25 e 35 anos. Com a nova lei, a idade será considerada na data de publicação do edital do concurso público, e não na data de inscrição. \nVeto  \nA norma teve origem no Projeto de Lei (PL) 1.469/2020, do deputado Guilherme Derrite (PP-SP). No Senado, recebeu relatoria com parecer favorável do senador Jorge Seif (PL-SC). \nO Executivo vetou integralmente (VET 1/2026) o projeto por considerá-lo inconstitucional e contrário ao interesse público. Segundo o governo, a uniformização nacional rígida da idade máxima de ingresso viola a autonomia dos estados e compromete a capacidade dos governos estaduais de administrar os efetivos. O Congresso Nacional, entretanto, derrubou o veto na sessão de 17 de dezembro."
+    },
+    {
+      "titulo": "Medida provisória abre crédito de R$ 3 bilhões para precatórios do Fundef",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+      "fonte": "Senado Federal",
+      "data": "2026-12-28T12:55:14+00:00",
+      "resumo": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (Fundef). \nEsses precatórios decorrem de dívidas reconhecidas pela Justiça por diferenças na complementação federal ao antigo fundo de ensino. \nPublicada em edição extra do DOU na quinta-feira (24), a MP libera um crédito total de R$ 3.023.168.294,00 para o cumprimento de sentenças judiciais ligadas ao termo de acordo que antecipa, para 2026, o pagamento dessas parcelas.\nAssinada pelo presidente Luiz Inácio Lula da Silva, a MP tem três artigos: o primeiro abre o crédito, o segundo informa que os recursos vêm da anulação de dotações orçamentárias do Fundo Nacional de Saúde e o terceiro coloca a medida em vigor na data da publicação. \nEmbora tenha força de lei desde sua publicação, o texto ainda precisará ser submetido ao Congresso Nacional."
+    },
+    {
       "titulo": "Códigos Negros busca arte que use IA para reverter imaginário racista",
       "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
       "fonte": "Agência Brasil",
@@ -664,41 +699,6 @@
       "fonte": "CSPB",
       "data": "2026-12-17T09:37:00+00:00",
       "resumo": "    Homenagem ao presidente da CSPB reconhece a importância da organização sindical e da luta coletiva na representação dos trabalhadores do setor público "
-    },
-    {
-      "titulo": "Após ampla articulação da CSPB e do movimento sindical, Câmara aprova PL 1893/2026",
-      "url": "https://fesmig.org.br/2680-2/",
-      "fonte": "FESMIG — Minas Gerais",
-      "data": "2026-12-17T09:26:37+00:00",
-      "resumo": "Conquista histórica abre caminho para regulamentar o direito à negociação coletiva no serviço público. Atuação da CSPB, suas federações filiadas, entidades sindicais, centrais e parlamentares foi decisiva para construir o consenso que viabilizou a aprovação. Proposta segue agora para o Senado Federal Uma importante vitória para os trabalhadores do serviço público brasileiro foi conquistada nesta quarta-feira (16/12). O Plenário da Câmara dos Deputados aprovou o Projeto de Lei (PL 1893/2026), que regulamenta o direito à negociação coletiva no setor público. A aprovação é resultado de uma ampla mobilização e de um intenso processo de articulação política conduzido pela Confederação dos [&#8230;]"
-    },
-    {
-      "titulo": "Nova diretoria do SISNOVA toma posse em Nova Serrana para o quinquênio 2026–2031",
-      "url": "https://fesmig.org.br/nova-diretoria-do-sisnova-toma-posse-em-nova-serrana-para-o-quinquenio-2026-2031/",
-      "fonte": "FESMIG — Minas Gerais",
-      "data": "2026-12-17T07:00:00+00:00",
-      "resumo": "Com a professora Elenir Raimundo de Camargos à frente da entidade, gestão assume com foco na ampliação da sede, fortalecimento jurídico e defesa dos pisos e carreiras do funcionalismo Aconteceu nesta terça-feira (15), em Nova Serrana, a cerimônia de posse da nova diretoria do Sindicato dos Servidores Públicos Municipais de Nova Serrana (SISNOVA) para o quinquênio 2026–2031. A posse ocorre após a eleição realizada no dia 7 de outubro de 2026, que elegeu a chapa encabeçada pela presidente Elenir Raimundo de Camargos. Durante a solenidade, todos os dirigentes eleitos foram diplomados e assinaram o termo de posse, selando o início [&#8230;]"
-    },
-    {
-      "titulo": "Senado aprova reajuste para servidores da Câmara; texto vai à sanção",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao",
-      "fonte": "Senado Federal",
-      "data": "2026-12-17T03:09:24+00:00",
-      "resumo": "Os servidores da Câmara dos Deputados poderão ter reajuste nas tabelas de remuneração, dividido em quatro parcelas de 5%. O Senado aprovou projeto de que atualiza a estrutura salarial dos funcionários da Casa e cria nova tabela de remuneração para os ocupantes de cargos de natureza especial.  \nO PL 6.339/2026 altera a Lei 15.349, de 2026, que trata da modernização da Carreira Legislativa da Câmara dos Deputados. O reajuste será aplicado de forma escalonada, em quatro parcelas de 5%, conforme o cronograma previsto no texto aprovado.\nO projeto também reorganiza a remuneração dos cargos de natureza especial (CNE), ocupados por profissionais que exercem atividades de assessoramento e apoio à Câmara. A nova estrutura estabelece tabelas específicas para esses cargos e modifica a organização remuneratória da Casa.\nA proposta foi aprovada pela Câmara dos Deputados em turno único e encaminhada ao Senado. Com a aprovação dos senadores, o texto segue para sanção presidencial.\nO senador Izalci Lucas (PL-DF) foi o relator de Plenário. Em seu parecer, ele destacou que o projeto \"contribui para a recuperação das perdas inflacionárias, a valorização e a retenção dos profissionais qualificados\"."
-    },
-    {
-      "titulo": "Reajuste dos servidores da Defensoria Pública da União avança à sanção",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reajuste-dos-servidores-da-defensoria-publica-da-uniao-avanca-a-sancao",
-      "fonte": "Senado Federal",
-      "data": "2026-12-17T03:03:26+00:00",
-      "resumo": "Os servidores da Defensoria Pública da União (DPU) poderão ter reajuste salarial em três parcelas, a partir de setembro de 2027, e novas regras de carreira. O Senado aprovou na noite desta quarta-feira (16) o Projeto de Lei (PL) 6.275/2026, que segue para sanção.\nRelatada no Plenário pelo senador Izalci Lucas (PL-DF), a proposta foi enviada ao Congresso Nacional pela própria DPU e já havia sido aprovada na Câmara dos Deputados.\nO projeto estabelece novas tabelas de remuneração para cargos de nível médio, de nível superior e em comissão. A recomposição será aplicada em setembro de 2027, julho de 2028 e julho de 2029. O texto reajusta a gratificação de desempenho e cria 91 cargos em comissão no quadro permanente de pessoal da DPU.\nA defensora pública-geral federal, Tarcijany Linhares Aguiar Machado, acompanhou a votação no Plenário."
-    },
-    {
-      "titulo": "Sintrapp convoca assembleia com servidores (as) de Prudente após posicionamento da administração acerca de cortes no vale-alimentação (18.12.26)",
-      "url": "https://sintrapp.com.br/prudente/sintrapp-convoca-assembleia-com-servidores-as-de-prudente-apos-posicionamento-da-administracao-acerca-de-cortes-no-vale-alimentacao-18-12-26/",
-      "fonte": "SINTRAPP — Presidente Prudente",
-      "data": "2026-12-16T23:24:20+00:00",
-      "resumo": " 🗓️ &#124; 18/12, às 18h.📍 &#124; Auditório do Sindicato dos Bancários &#124; R. Casemiro Dias, 379 &#8211; Vila Nova 📃 &#124; Pauta: Posicionamento da prefeitura sobre cortes no vale-alimentação; deliberar sobre greve da categoria ou outras providências. É de extrema importância que todas e todos participem e estejam mobilizados para garantir que direitos não sejam &#8230; \n O post  Sintrapp convoca assembleia com servidores (as) de Prudente após posicionamento da administração acerca de cortes no vale-alimentação (18.12.26)  apareceu primeiro em  Sintrapp . "
     }
   ]
 }
