@@ -1,12 +1,12 @@
 {
-  "atualizado_ate": "2026-12-27",
+  "atualizado_ate": "2026-12-28",
   "meses": [
     {
       "mes": "2026-12",
-      "visualizacoes": 1374,
+      "visualizacoes": 1390,
       "visitantes_ativos": 39,
       "aberturas_convenios": 67,
-      "acessos_servicos": 129,
+      "acessos_servicos": 134,
       "beneficios": {
         "volus-elo": 6,
         "totalpass": 12,
@@ -21,25 +21,25 @@
         "whatsapp": 2,
         "area_associado": 29,
         "filiacao": 6,
-        "holerite_prefeitura": 29,
+        "holerite_prefeitura": 33,
         "holerite_portoprev": 12,
         "holerite_saae": 5,
-        "convenios": 46
+        "convenios": 47
       },
       "cliques_portal": {
         "ig_next": 170,
         "outro_botao": 82,
         "ig_prev": 37,
         "next_photo": 34,
+        "holerite_prefeitura": 33,
+        "navegacao_interna": 30,
         "area_associado": 29,
-        "holerite_prefeitura": 29,
-        "navegacao_interna": 28,
-        "sindserv_em_acao": 28,
-        "inicio": 18,
+        "sindserv_em_acao": 29,
+        "inicio": 20,
         "instagram": 15,
         "holerite_portoprev": 12,
+        "convenios": 9,
         "link_externo": 9,
-        "convenios": 8,
         "totalpass": 8,
         "constal_habitacao": 7,
         "constal_saude": 7,
@@ -63,6 +63,7 @@
         "portoprev": 2,
         "prefeitura": 2,
         "saae": 2,
+        "sobre": 2,
         "telefone": 2,
         "whatsapp": 2,
         "whatsapp_parceiro": 2,
@@ -71,8 +72,7 @@
         "card_constal_habitacao": 1,
         "card_juridico": 1,
         "famo": 1,
-        "noticias": 1,
-        "sobre": 1
+        "noticias": 1
       }
     }
   ]
